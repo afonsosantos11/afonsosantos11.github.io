@@ -1,0 +1,146 @@
+%-------------------------
+% Resume in Latex
+% Based on the Jake Gutierrez template
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{
+  \item\small{#1 \vspace{-2pt}}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={} ]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+
+\begin{document}
+
+\begin{center}
+    \textbf{\Huge \scshape Afonso Santos} \\ \vspace{1pt}
+     \small +351 937 308 380 $|$ \href{mailto:afonso.sardo@ua.pt}{\underline{afonso.sardo@ua.pt}} $|$ 
+    \href{https://github.com/afonsosantos11}{\underline{github.com/afonsosantos11}}
+\end{center}
+
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of Aveiro}{Aveiro, PT}
+      {Bachelor's in Software Engineering}{Sep. 2024 -- Present}
+    \resumeSubheading
+      {Dr. Mario Sacramento Secondary School}{Aveiro, PT}
+      {High school education with a focus on the sciences. }{Sep. 2021 -- Jun. 2024}
+  \resumeSubHeadingListEnd
+
+\section{Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Altice Labs}{Aveiro, Portugal}
+      {DevOps Intern, DevOps team}{Aug. 2026}
+      \resumeItemListStart
+        \resumeItem{Replaced the \texttt{sudo} rules of a product Linux user with \texttt{polkit} rules to make permissions more restrictive and improve security.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+\section{Projects}
+\resumeSubHeadingListStart
+
+  \resumeProjectHeading
+    {\textbf{SmartParking} $|$ \emph{Java, Spring Boot, React, PostgreSQL, RabbitMQ, Docker}}{Feb. 2026 -- May 2026}
+  \resumeItemListStart
+    \resumeItem{Parking management system with a Spring Boot backend and Keycloak-based authentication/authorization.}
+    \resumeItem{User management with roles ADMIN, MANAGER, and DRIVER.}
+    \resumeItem{Automatic seeding of users, parks, sensors, and historical data in TimescaleDB.}
+    \resumeItem{APIs documented with OpenAPI/Swagger and RabbitMQ integration for sensor message consumption.}
+  \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\textbf{Async Priority Reverse Proxy} $|$ \emph{Python, FastAPI, WebSockets, Docker, networking}}{Apr. 2026 -- May 2026}
+  \resumeItemListStart
+    \resumeItem{Asynchronous reverse proxy for networked services with priority-based request handling.}
+    \resumeItem{Backend pool selection, GET response caching with TTL, health checks, and live WebSocket monitoring.}
+    \resumeItem{TCP binary interface plus a dockerized multi-service setup with API and web backends.}
+  \resumeItemListEnd
+  
+  \resumeProjectHeading
+    {\textbf{Concurrent HTTP Server} $|$ \emph{C, threads, sockets, semaphores, Linux}}{Nov. 2025 -- Dec. 2025}
+  \resumeItemListStart
+    \resumeItem{Concurrent HTTP/1.1 server with a master-worker architecture using processes and thread pools.}
+    \resumeItem{Use of POSIX semaphores, mutexes, condition variables, and shared memory for synchronization.}
+    \resumeItem{Multithreaded LRU cache and thread-safe logging/statistics.}
+  \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\textbf{Festival Manager} $|$ \emph{SQL, relational modeling}}{Oct. 2025 -- Dec. 2025}
+  \resumeItemListStart
+    \resumeItem{Database project for managing music festivals/competitions.}
+    \resumeItem{Relational model with users, clients, staff, concerts, bands, musicians, stages, tickets, and performances.}
+    \resumeItem{Definition of keys, constraints, triggers, stored procedures, and UDFs.}
+  \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+    \textbf{Languages}{: Java, Python, C, SQL, HTML, CSS, JavaScript, TypeScript} \\
+    \textbf{Frameworks \& Libraries}{: Spring Boot, Spring Security, FastAPI, React, WebSocket, NumPy} \\
+    \textbf{Databases}{: PostgreSQL, MongoDB, Redis, Cassandra, Microsoft SQL Server, Neo4j, TimescaleDB} \\
+    \textbf{Message Brokers \& Streaming}{: RabbitMQ} \\
+    \textbf{DevOps \& Tools}{: Docker, Docker Compose, Maven, Git, Keycloak, Swagger/OpenAPI} \\
+    \textbf{Systems \& Networking}{: Linux, polkit, POSIX, threads, processes, semaphores, shared memory, sockets, concurrency} \\
+  }}
+\end{itemize}
+
+\end{document}
