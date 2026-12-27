@@ -24,15 +24,9 @@ I'm learning about full-stack development and software engineering through cours
 
 | Project | What it does | Stack |
 | --- | --- | --- |
-| [HoopStats](https://github.com/afonsosantos11/hoopstats) | Personal, local-first basketball stats app: upload game footage and get per-player and team stats from confirmed events, with tracking, automatic event detectors, a review queue, shot charts and a browser UI. | `Python` `FastAPI` `SQLite` `YOLO` `OpenCV` |
 | [aLinha](https://github.com/PEI-aLinha/alinha) ([microsite](https://pei-alinha.github.io/)) | CISO-as-a-Service for Portuguese SMEs (NIS2, GDPR, AI Act): plugin-based platform with a Kotlin/Spring Boot core, React/TypeScript shell, BFF, Python AI service and Docker deployment. | `Kotlin` `Spring Boot` `React` `TypeScript` `Docker` |
 | [OmniCampus](https://github.com/OmniCampus/OmniCampus) | Campus e-bike service: short reservations between terminals and rental plans with waiting-list priorities, penalties and fleet telemetry. Built with Java 21, Spring Boot 4, PostgreSQL, React, an MQTT fleet simulator and Stripe test mode; I was DevOps Master. | `Java` `Spring Boot` `React` `PostgreSQL` `MQTT` |
-| [Concurrent HTTP Server](https://github.com/afonsosantos11/concurrent-http-server) | HTTP/1.1 server from scratch: master-worker processes, thread pools, shared-memory statistics, thread-safe logging, and a multithreaded LRU cache. Ships with functional, concurrency, and stress test scripts. | `C` `POSIX` `sockets` |
-| Async Priority Reverse Proxy ¹ | Asynchronous reverse proxy with priority-based request scheduling, backend pool selection, GET response caching with TTL, health checks, live WebSocket monitoring, and a TCP binary interface. | `Python` `FastAPI` `Docker` |
-| SmartParking ¹ | Parking platform: Spring Boot API with Keycloak auth and ADMIN / MANAGER / DRIVER roles, RabbitMQ sensor ingestion, OpenAPI docs, and automatic seeding into TimescaleDB. | `Java` `Spring Boot` `React` `PostgreSQL` |
-| [Festival Manager](https://github.com/afonsosantos11/ProjetoFBD) | Relational database for music festivals and competitions: keys, constraints, triggers, stored procedures, and user-defined functions. | `SQL` |
-
-¹ Group coursework with a private repository. Happy to walk through the architecture and the parts I wrote.
+| [HoopStats](https://github.com/afonsosantos11/hoopstats) | Personal, local-first basketball stats app: upload game footage and get per-player and team stats from confirmed events, with tracking, automatic event detectors, a review queue, shot charts and a browser UI. | `Python` `FastAPI` `SQLite` `YOLO` `OpenCV` |
 
 ## Stack
 
@@ -57,6 +51,17 @@ Replaced the sudo rules of a product Linux user with polkit rules to make permis
 **Bachelor's in Software Engineering** - University of Aveiro · Sep 2024 - Present
 
 **High School Education, Sciences** - Dr. Mário Sacramento Secondary School · Sep 2021 - Jun 2024
+
+## Other projects
+
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [Concurrent HTTP Server](https://github.com/afonsosantos11/concurrent-http-server) | HTTP/1.1 server from scratch: master-worker processes, thread pools, shared-memory statistics, thread-safe logging, and a multithreaded LRU cache. Ships with functional, concurrency, and stress test scripts. | `C` `POSIX` `sockets` |
+| Async Priority Reverse Proxy ¹ | Asynchronous reverse proxy with priority-based request scheduling, backend pool selection, GET response caching with TTL, health checks, live WebSocket monitoring, and a TCP binary interface. | `Python` `FastAPI` `Docker` |
+| SmartParking ¹ | Parking platform: Spring Boot API with Keycloak auth and ADMIN / MANAGER / DRIVER roles, RabbitMQ sensor ingestion, OpenAPI docs, and automatic seeding into TimescaleDB. | `Java` `Spring Boot` `React` `PostgreSQL` |
+| [Festival Manager](https://github.com/afonsosantos11/ProjetoFBD) | Relational database for music festivals and competitions: keys, constraints, triggers, stored procedures, and user-defined functions. | `SQL` |
+
+¹ Group coursework with a private repository. Happy to walk through the architecture and the parts I wrote.
 
 ## Portfolio and CV
 
