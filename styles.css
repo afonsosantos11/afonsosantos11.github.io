@@ -573,7 +573,7 @@ main[id] {
   gap: 7px;
   min-height: 38px;
   padding: 0 15px;
-  border: 1px solid var(--line-strong);
+  border: 1px solid #8f897c;
   border-radius: 999px;
   background: var(--card);
   color: var(--ink);
