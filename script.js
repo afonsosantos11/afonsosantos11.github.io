@@ -54,9 +54,6 @@ const translations = {
       "Parking management platform with Keycloak authentication, role-based access, RabbitMQ sensor ingestion, OpenAPI documentation, and automatic seeding of users, parks, sensors, and history into TimescaleDB.",
     descFestival:
       "Relational database for music festivals and competitions, covering schema design, keys, constraints, triggers, stored procedures, and user-defined functions.",
-    notePublic: "Public repository",
-    notePublicProgress: "Public repository · in progress",
-    notePrivate: "Group project · private repo",
     viewGithub: "View on GitHub",
     viewMicrosite: "Microsite",
     walkthrough: "Walkthrough on request",
@@ -126,9 +123,6 @@ const translations = {
       "Plataforma de gestão de estacionamento com autenticação Keycloak, acesso por perfis, ingestão de dados de sensores via RabbitMQ, documentação OpenAPI e seeding automático de utilizadores, parques, sensores e histórico em TimescaleDB.",
     descFestival:
       "Base de dados relacional para festivais e competições musicais, cobrindo desenho de esquema, chaves, restrições, triggers, procedimentos armazenados e funções definidas pelo utilizador.",
-    notePublic: "Repositório público",
-    notePublicProgress: "Repositório público · em curso",
-    notePrivate: "Projeto de grupo · repositório privado",
     viewGithub: "Ver no GitHub",
     viewMicrosite: "Microsite",
     walkthrough: "Explicação a pedido",

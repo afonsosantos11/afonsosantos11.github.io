@@ -552,34 +552,37 @@ main[id] {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-start;
   gap: 8px 14px;
   margin-top: auto;
   padding-top: 15px;
   border-top: 1px solid var(--line);
 }
 
-.card-note {
-  color: var(--faint);
-  font-size: 0.8rem;
-}
-
 .card-links {
   display: inline-flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 8px 16px;
+  gap: 8px;
 }
 
 .card-link {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  justify-content: center;
+  gap: 7px;
+  min-height: 38px;
+  padding: 0 15px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: var(--card);
   color: var(--ink);
-  font-size: 0.88rem;
+  font-size: 0.83rem;
   font-weight: 550;
+  line-height: 1;
   text-decoration: none;
-  transition: color 0.2s ease;
+  white-space: nowrap;
+  transition: border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease;
 }
 
 .card-link .icon {
@@ -588,13 +591,13 @@ main[id] {
   transition: transform 0.25s var(--ease);
 }
 
-.card-link:hover,
-.card-clickable:hover .card-link {
-  color: var(--accent);
+.card-link:hover {
+  border-color: var(--ink);
+  background: var(--surface);
+  color: var(--ink);
 }
 
-.card-link:hover .icon,
-.card-clickable:hover .card-link .icon {
+.card-link:hover .icon {
   transform: translate(2px, -2px);
 }
 
