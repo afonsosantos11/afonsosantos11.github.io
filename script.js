@@ -41,6 +41,10 @@ const translations = {
       "Personal, local-first basketball stats app: upload game footage and get per-player and team stats from confirmed events. Assisted-auto pipeline with player tracking, event detectors, a review queue, shot charts and a plain HTML/CSS/JS web UI.",
     altHoop:
       "HoopStats review screen: a basketball clip beside a confidence gauge, shot chart and confirm/scratch controls.",
+    altLinha:
+      "aLinha client portfolio screen: a table of 12 Portuguese SMEs with their compliance phase and next step.",
+    altOmni:
+      "OmniCampus bike map on desktop and mobile: campus terminals with free bikes and docks, battery levels on the phone view.",
     descHttp:
       "HTTP/1.1 server built from scratch with master-worker processes, thread pools, shared-memory statistics, a multithreaded LRU cache, and thread-safe logging. Includes functional, concurrency, and stress test scripts.",
     descProxy:
@@ -53,6 +57,7 @@ const translations = {
     notePublicProgress: "Public repository · in progress",
     notePrivate: "Group project · private repo",
     viewGithub: "View on GitHub",
+    viewMicrosite: "Microsite",
     walkthrough: "Walkthrough on request",
     tagDatabase: "Database design",
     toolkitSub: "Languages, frameworks, and tools I've worked with.",
@@ -117,6 +122,10 @@ const translations = {
       "Aplicação pessoal e local-first para estatísticas de basquetebol: carrega vídeos de jogos e obtém estatísticas por jogador e de equipa a partir de eventos confirmados. Pipeline assisted-auto com tracking de jogadores, detetores de eventos, fila de revisão, shot charts e uma interface web simples em HTML/CSS/JS.",
     altHoop:
       "Ecrã de revisão do HoopStats: um clipe de basquetebol ao lado de uma barra de confiança, shot chart e botões de confirmar/descartar.",
+    altLinha:
+      "Ecrã da carteira de clientes do aLinha: uma tabela de 12 PMEs portuguesas com a sua fase de conformidade e próximo passo.",
+    altOmni:
+      "Mapa de bicicletas do OmniCampus no desktop e no telemóvel: terminais do campus com bicicletas e docas livres e níveis de bateria na vista do telemóvel.",
     descHttp:
       "Servidor HTTP/1.1 construído de raiz com processos master-worker, thread pools, estatísticas em memória partilhada, uma cache LRU multithread e logging thread-safe. Inclui scripts de testes funcionais, de concorrência e de stress.",
     descProxy:
@@ -129,6 +138,7 @@ const translations = {
     notePublicProgress: "Repositório público · em curso",
     notePrivate: "Projeto de grupo · repositório privado",
     viewGithub: "Ver no GitHub",
+    viewMicrosite: "Microsite",
     walkthrough: "Explicação a pedido",
     tagDatabase: "Design de bases de dados",
     toolkitSub: "Linguagens, frameworks e ferramentas com que já trabalhei.",
