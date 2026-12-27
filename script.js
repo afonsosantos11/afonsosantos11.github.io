@@ -28,12 +28,6 @@ const translations = {
     otherProjects: "Other projects",
     otherProjectsSub: "More coursework and team builds.",
     techAria: "Technologies",
-    dateLinha: "Sep 2026 - Jun 2027",
-    dateOmni: "Nov - Dec 2026",
-    dateHttp: "Nov - Dec 2025",
-    dateProxy: "Apr - May 2026",
-    dateParking: "Feb - May 2026",
-    dateFestival: "Oct - Dec 2025",
     descLinha:
       "CISO-as-a-Service for Portuguese SMEs, covering NIS2, GDPR and the AI Act. Plugin-based platform with a Kotlin/Spring Boot core, React/TypeScript shell, BFF, Python AI service and Docker deployment.",
     descOmni:
@@ -97,12 +91,6 @@ const translations = {
     otherProjects: "Outros projetos",
     otherProjectsSub: "Mais trabalhos de unidades curriculares e de grupo.",
     techAria: "Tecnologias",
-    dateLinha: "Set 2026 - Jun 2027",
-    dateOmni: "Nov - Dez 2026",
-    dateHttp: "Nov - Dez 2025",
-    dateProxy: "Abr - Mai 2026",
-    dateParking: "Fev - Mai 2026",
-    dateFestival: "Out - Dez 2025",
     descLinha:
       "CISO-as-a-Service para PMEs portuguesas, cobrindo NIS2, RGPD e o AI Act. Plataforma de plugins com core em Kotlin/Spring Boot, shell em React/TypeScript, BFF, serviço de IA em Python e deploy com Docker.",
     descOmni:
