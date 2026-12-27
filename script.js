@@ -43,7 +43,7 @@ const translations = {
     altHoop:
       "HoopStats review screen: a basketball clip beside a confidence gauge, shot chart and confirm/scratch controls.",
     altLinha:
-      "aLinha dashboard for security officer Rui Santos: assessment progress, weekly tasks and a review/submit prompt.",
+      "aLinha AI assistant page for Rui: a greeting and suggestion cards to ask about next actions, assessment status, registering an asset, NIS2 and drafting a policy.",
     altOmni:
       "OmniCampus bike map on desktop and mobile: campus terminals with free bikes and docks, battery levels on the phone view.",
     descHttp:
@@ -115,7 +115,7 @@ const translations = {
     altHoop:
       "Ecrã de revisão do HoopStats: um clipe de basquetebol ao lado de uma barra de confiança, shot chart e botões de confirmar/descartar.",
     altLinha:
-      "Painel do aLinha para o responsável de segurança Rui Santos: progresso da avaliação, tarefas da semana e um pedido de revisão e submissão.",
+      "Página do assistente de IA do aLinha para o Rui: saudação e cartões de sugestão para perguntar sobre próximas ações, estado da avaliação, registar um ativo, NIS2 e redigir uma política.",
     altOmni:
       "Mapa de bicicletas do OmniCampus no desktop e no telemóvel: terminais do campus com bicicletas e docas livres e níveis de bateria na vista do telemóvel.",
     descHttp:
