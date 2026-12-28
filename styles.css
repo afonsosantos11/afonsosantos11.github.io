@@ -13,7 +13,6 @@
 :root {
   --bg: #fbfaf7;
   --surface: #f3f1ec;
-  --card: #ffffff;
   --ink: #171614;
   --muted: #625f58;
   --faint: #706d64;
@@ -35,6 +34,7 @@
 
 html {
   color-scheme: light;
+  font-size: 112.5%;
   scroll-behavior: smooth;
   scrollbar-color: #c9c5bc var(--bg);
   -webkit-text-size-adjust: 100%;
@@ -45,7 +45,7 @@ body {
   background: var(--bg);
   color: var(--ink);
   font-family: var(--display);
-  font-size: 1.0625rem;
+  font-size: 1rem;
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
@@ -146,7 +146,7 @@ main[id] {
 .brand {
   margin-right: auto;
   color: var(--ink);
-  font-size: 1.02rem;
+  font-size: 1.08rem;
   font-weight: 650;
   letter-spacing: -0.015em;
   text-decoration: none;
@@ -162,7 +162,7 @@ main[id] {
 .site-nav a {
   padding: 6px 0;
   color: var(--muted);
-  font-size: 0.9rem;
+  font-size: 0.94rem;
   font-weight: 500;
   text-decoration: none;
   white-space: nowrap;
@@ -174,11 +174,11 @@ main[id] {
 }
 
 .header-cv {
-  padding: 7px 14px;
+  padding: 8px 15px;
   border: 1px solid var(--line-strong);
   border-radius: 999px;
   color: var(--ink);
-  font-size: 0.85rem;
+  font-size: 0.9rem;
   font-weight: 550;
   text-decoration: none;
   transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
@@ -206,19 +206,28 @@ main[id] {
 }
 
 .lang-switch button {
+  position: relative;
   appearance: none;
-  padding: 5px 8px;
+  min-width: 40px;
+  min-height: 36px;
+  padding: 0 9px;
   border: 0;
   border-radius: 999px;
   background: transparent;
   color: var(--muted);
   font: inherit;
-  font-size: 0.76rem;
+  font-size: 0.82rem;
   font-weight: 600;
   line-height: 1;
   letter-spacing: 0.02em;
   cursor: pointer;
   transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.lang-switch button::before {
+  content: "";
+  position: absolute;
+  inset: -4px 0;
 }
 
 .lang-switch button:hover {
@@ -242,7 +251,7 @@ main[id] {
 .hero-role {
   margin-bottom: 20px;
   color: var(--ink);
-  font-size: 1rem;
+  font-size: 1.08rem;
   font-weight: 500;
   letter-spacing: -0.005em;
 }
@@ -267,7 +276,7 @@ main[id] {
   gap: 8px 18px;
   margin-bottom: 34px;
   color: var(--muted);
-  font-size: 0.92rem;
+  font-size: 1rem;
 }
 
 .meta-item {
@@ -296,9 +305,9 @@ main[id] {
   justify-content: center;
   gap: 8px;
   height: 48px;
-  padding: 0 21px;
+  padding: 0 22px;
   border-radius: 999px;
-  font-size: 0.93rem;
+  font-size: 0.98rem;
   font-weight: 550;
   letter-spacing: -0.005em;
   text-decoration: none;
@@ -354,7 +363,7 @@ main[id] {
 .label {
   margin-bottom: 22px;
   color: var(--faint);
-  font-size: 0.78rem;
+  font-size: 0.83rem;
   font-weight: 600;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -380,8 +389,8 @@ main[id] {
 }
 
 .statement.is-animated .sw {
-  color: #c8c5c0;
-  color: color-mix(in oklab, var(--ink) 28%, var(--bg));
+  color: #b0ada5;
+  color: color-mix(in oklab, var(--ink) 50%, var(--bg));
 }
 
 .statement.is-animated .sw.is-on {
@@ -397,8 +406,8 @@ main[id] {
 }
 
 .section-head h2 {
-  margin-bottom: 8px;
-  font-size: clamp(1.5rem, 2.6vw, 2rem);
+  margin-bottom: 10px;
+  font-size: clamp(1.65rem, 2.6vw, 2.15rem);
   font-weight: 650;
   line-height: 1.15;
   letter-spacing: -0.03em;
@@ -406,7 +415,7 @@ main[id] {
 
 .section-head p {
   color: var(--muted);
-  font-size: 0.96rem;
+  font-size: 1.04rem;
   line-height: 1.55;
 }
 
@@ -419,23 +428,14 @@ main[id] {
 
 .project-list {
   display: grid;
-  gap: 18px;
+  gap: 0;
 }
 
 .project-card {
   position: relative;
   display: flex;
   flex-direction: column;
-  padding: clamp(1.35rem, 2.5vw, 1.85rem);
-  border: 1px solid var(--line);
-  border-radius: 18px;
-  background: var(--card);
-  transition: border-color 0.25s ease, transform 0.25s var(--ease);
-}
-
-.project-card:hover {
-  border-color: var(--line-strong);
-  transform: translateY(-2px);
+  padding: 0;
 }
 
 .card-title-link::after {
@@ -456,6 +456,11 @@ main[id] {
   }
 }
 
+.project-list .project-card {
+  padding-top: clamp(1.75rem, 3.5vw, 2.5rem);
+  border-top: 1px solid var(--line);
+}
+
 .project-card--featured {
   grid-column: 1 / -1;
   display: grid;
@@ -471,6 +476,11 @@ main[id] {
   border: 1px solid var(--line);
   border-radius: 12px;
   background: var(--surface);
+  transition: border-color 0.25s ease;
+}
+
+.project-card:hover .featured-media {
+  border-color: var(--line-strong);
 }
 
 .featured-media img {
@@ -496,15 +506,15 @@ main[id] {
   border-radius: 999px;
   background: var(--surface);
   color: var(--ink);
-  font-size: 0.78rem;
+  font-size: 0.83rem;
   font-weight: 500;
   line-height: 1.4;
   white-space: nowrap;
 }
 
 .project-card h3 {
-  margin-bottom: 10px;
-  font-size: clamp(1.2rem, 1.8vw, 1.4rem);
+  margin-bottom: 12px;
+  font-size: clamp(1.3rem, 1.9vw, 1.55rem);
   font-weight: 650;
   line-height: 1.25;
   letter-spacing: -0.02em;
@@ -524,9 +534,9 @@ main[id] {
 
 .project-card > p,
 .featured-body > p {
-  margin-bottom: 22px;
+  margin-bottom: 24px;
   color: var(--muted);
-  font-size: 0.97rem;
+  font-size: 1.02rem;
   line-height: 1.6;
   text-wrap: pretty;
 }
@@ -554,13 +564,13 @@ main[id] {
   align-items: center;
   justify-content: center;
   gap: 7px;
-  min-height: 38px;
-  padding: 0 15px;
+  min-height: 44px;
+  padding: 0 16px;
   border: 1px solid #8f897c;
   border-radius: 999px;
-  background: var(--card);
+  background: var(--bg);
   color: var(--ink);
-  font-size: 0.83rem;
+  font-size: 0.9rem;
   font-weight: 550;
   line-height: 1;
   text-decoration: none;
@@ -569,8 +579,8 @@ main[id] {
 }
 
 .card-link .icon {
-  width: 13px;
-  height: 13px;
+  width: 14px;
+  height: 14px;
   transition: transform 0.25s var(--ease);
 }
 
@@ -585,25 +595,28 @@ main[id] {
 }
 
 .project-grid--other {
-  gap: 14px;
+  column-gap: clamp(1.5rem, 4vw, 3rem);
+  row-gap: 0;
 }
 
 .project-grid--other .project-card {
-  padding: clamp(1.15rem, 2vw, 1.5rem);
+  padding-block: clamp(1.25rem, 2.2vw, 1.7rem);
+  border-top: 1px solid var(--line);
 }
 
 .project-grid--other .project-card h3 {
-  font-size: clamp(1.05rem, 1.4vw, 1.2rem);
+  font-size: clamp(1.12rem, 1.4vw, 1.3rem);
 }
 
 .project-grid--other .project-card > p {
-  margin-bottom: 16px;
-  font-size: 0.92rem;
+  margin-bottom: 18px;
+  font-size: 0.98rem;
 }
 
 /* ---------- Experience ---------- */
 .edu-card.exp-card {
   align-items: flex-start;
+  border-top: 1px solid var(--line);
 }
 
 .exp-main {
@@ -617,7 +630,7 @@ main[id] {
 .exp-desc {
   margin-bottom: 14px;
   color: var(--muted);
-  font-size: 0.96rem;
+  font-size: 1.02rem;
   line-height: 1.6;
   text-wrap: pretty;
 }
@@ -625,7 +638,7 @@ main[id] {
 /* ---------- Education ---------- */
 .edu-list {
   display: grid;
-  gap: 12px;
+  gap: 0;
 }
 
 .edu-card {
@@ -634,15 +647,13 @@ main[id] {
   align-items: center;
   justify-content: space-between;
   gap: 12px 24px;
-  padding: clamp(1.35rem, 2.5vw, 1.85rem);
-  border: 1px solid var(--line);
-  border-radius: 18px;
-  background: var(--card);
+  padding-block: clamp(1.25rem, 2.2vw, 1.7rem);
+  border-top: 1px solid var(--line);
 }
 
 .edu-card h3 {
   margin-bottom: 4px;
-  font-size: clamp(1.15rem, 1.8vw, 1.35rem);
+  font-size: clamp(1.2rem, 1.9vw, 1.45rem);
   font-weight: 650;
   line-height: 1.3;
   letter-spacing: -0.02em;
@@ -650,12 +661,12 @@ main[id] {
 
 .edu-school {
   color: var(--muted);
-  font-size: 0.95rem;
+  font-size: 1rem;
 }
 
 .edu-meta {
   color: var(--faint);
-  font-size: 0.88rem;
+  font-size: 0.94rem;
   line-height: 1.6;
   text-align: right;
 }
@@ -667,9 +678,7 @@ main[id] {
 }
 
 .contact-panel {
-  padding: clamp(2.75rem, 7vw, 5.25rem) clamp(1.25rem, 4vw, 3rem);
-  border-radius: 24px;
-  background: var(--surface);
+  padding-block: clamp(2.75rem, 7vw, 5.25rem);
   text-align: center;
 }
 
@@ -682,10 +691,10 @@ main[id] {
 }
 
 .contact-lede {
-  max-width: 46ch;
-  margin: 0 auto 30px;
+  max-width: 48ch;
+  margin: 0 auto 32px;
   color: var(--muted);
-  font-size: 1rem;
+  font-size: 1.06rem;
   line-height: 1.6;
   text-wrap: pretty;
 }
@@ -718,7 +727,7 @@ main[id] {
 .site-footer {
   padding: 26px 0 34px;
   color: var(--faint);
-  font-size: 0.85rem;
+  font-size: 0.9rem;
 }
 
 .footer-inner {
@@ -762,7 +771,25 @@ main[id] {
   }
 
   .hero-role {
-    font-size: 0.95rem;
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .header-inner {
+    gap: 8px;
+  }
+
+  .brand {
+    font-size: 1rem;
+  }
+
+  .header-cv {
+    padding-inline: 12px;
+  }
+
+  .header-tools {
+    gap: 6px;
   }
 }
 
@@ -778,10 +805,6 @@ main[id] {
 
   .edu-meta {
     text-align: left;
-  }
-
-  .contact-panel {
-    border-radius: 20px;
   }
 
   .contact-panel .btn {
