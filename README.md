@@ -56,12 +56,10 @@ Replaced the sudo rules of a product Linux user with polkit rules to make permis
 
 | Project | What it does | Stack |
 | --- | --- | --- |
-| Concurrent HTTP Server ¹ | HTTP/1.1 server from scratch: master-worker processes, thread pools, shared-memory statistics, thread-safe logging, and a multithreaded LRU cache. Ships with functional, concurrency, and stress test scripts. | `C` `POSIX` `sockets` |
-| Async Priority Reverse Proxy ¹ | Asynchronous reverse proxy with priority-based request scheduling, backend pool selection, GET response caching with TTL, health checks, live WebSocket monitoring, and a TCP binary interface. | `Python` `FastAPI` `Docker` |
-| SmartParking ¹ | Parking platform: Spring Boot API with Keycloak auth and ADMIN / MANAGER / DRIVER roles, RabbitMQ sensor ingestion, OpenAPI docs, and automatic seeding into TimescaleDB. | `Java` `Spring Boot` `React` `PostgreSQL` |
-| Festival Manager ¹ | Relational database for music festivals and competitions: keys, constraints, triggers, stored procedures, and user-defined functions. | `SQL` |
-
-¹ Private repository. Happy to walk through the architecture and the parts I wrote.
+| Concurrent HTTP Server | HTTP/1.1 server from scratch: master-worker processes, thread pools, shared-memory statistics, thread-safe logging, and a multithreaded LRU cache. Ships with functional, concurrency, and stress test scripts. | `C` `POSIX` `sockets` |
+| Async Priority Reverse Proxy | Asynchronous reverse proxy with priority-based request scheduling, backend pool selection, GET response caching with TTL, health checks, live WebSocket monitoring, and a TCP binary interface. | `Python` `FastAPI` `Docker` |
+| SmartParking | Parking platform: Spring Boot API with Keycloak auth and ADMIN / MANAGER / DRIVER roles, RabbitMQ sensor ingestion, OpenAPI docs, and automatic seeding into TimescaleDB. | `Java` `Spring Boot` `React` `PostgreSQL` |
+| Festival Manager | Relational database for music festivals and competitions: keys, constraints, triggers, stored procedures, and user-defined functions. | `SQL` |
 
 ## Portfolio and CV
 

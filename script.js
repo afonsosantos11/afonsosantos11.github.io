@@ -12,13 +12,13 @@ const translations = {
     navEducation: "Education",
     navContact: "Contact",
     heroRole: "Software engineering student at the University of Aveiro",
-    heroAvailability: "Open to software engineering opportunities — full-stack focus",
+    heroAvailability: "Open to software engineering opportunities with a full-stack focus",
     downloadCv: "Download CV (EN)",
     cvAria: "Download CV (English)",
     emailAria: "Email Afonso Santos",
     githubAria: "GitHub profile",
     aboutLabel: "About",
-    aboutHtml: `I build software across web applications, APIs, databases, and systems — through coursework and team projects. I'm especially interested in <strong>full-stack development</strong> and in turning ideas into reliable, working products.`,
+    aboutHtml: `I build software across web applications, APIs, databases, and systems through coursework and team projects. I'm especially interested in <strong>full-stack development</strong> and in turning ideas into reliable, working products.`,
     expRole: "DevOps Intern",
     expCompany: "Altice Labs · DevOps team",
     expDesc:
@@ -28,8 +28,6 @@ const translations = {
     selectedWorkSub: "Selected projects from coursework, team builds and personal work.",
     otherProjects: "Other projects",
     otherProjectsSub: "Earlier academic and team projects.",
-    otherNote:
-      "Private repositories — happy to walk through the architecture and the parts I wrote.",
     techAria: "Technologies",
     dateLinha: "Sep 2026 – Jun 2027",
     dateOmni: "Nov – Dec 2026",
@@ -41,7 +39,7 @@ const translations = {
     roleLinha: "My work: owned the Assessment plugin and built compliance rules and the AI legal assistant.",
     descLinha:
       "Security-compliance platform for Portuguese SMEs, helping them meet European cybersecurity (NIS2), data-protection (GDPR) and AI (AI Act) rules. Plugin-based architecture with a Kotlin/Spring Boot core, React/TypeScript shell, backend-for-frontend (BFF), Python AI service and Docker deployment.",
-    roleOmni: "My work: DevOps Master for the team — CI, deployment and observability.",
+    roleOmni: "My work: DevOps Master for the team, focused on CI, deployment and observability.",
     descOmni:
       "Campus e-bike service for a university: short reservations between terminals and rental plans with waiting-list priorities, penalties and fleet telemetry. Built with Java 21, Spring Boot 4, PostgreSQL 16, React 18, an MQTT (device-messaging) fleet simulator and Stripe test payments.",
     roleHoop: "Personal project: built the tracking pipeline, API, review flow and web UI.",
@@ -63,8 +61,6 @@ const translations = {
       "Relational database for music festivals and competitions, covering schema design, keys, constraints, triggers, stored procedures, and user-defined functions.",
     viewGithub: "View on GitHub",
     viewMicrosite: "Microsite",
-    walkthrough: "Request a walkthrough",
-    walkthroughSubject: "Project walkthrough request",
     backToTop: "Back to top",
     tagDatabase: "Database design",
     degree: "Bachelor's in Software Engineering",
@@ -90,13 +86,13 @@ const translations = {
     navEducation: "Formação",
     navContact: "Contacto",
     heroRole: "Estudante de Engenharia Informática na Universidade de Aveiro",
-    heroAvailability: "Disponível para oportunidades em engenharia informática — foco em full-stack",
+    heroAvailability: "Disponível para oportunidades em engenharia informática com foco em full-stack",
     downloadCv: "Descarregar CV (EN)",
     cvAria: "Descarregar CV (em inglês)",
     emailAria: "Enviar email a Afonso Santos",
     githubAria: "Perfil de GitHub",
     aboutLabel: "Sobre",
-    aboutHtml: `Construo software em aplicações web, APIs, bases de dados e sistemas — através de unidades curriculares e projetos de equipa. Tenho especial interesse em <strong>desenvolvimento full-stack</strong> e em transformar ideias em produtos fiáveis e funcionais.`,
+    aboutHtml: `Construo software em aplicações web, APIs, bases de dados e sistemas através de unidades curriculares e projetos de equipa. Tenho especial interesse em <strong>desenvolvimento full-stack</strong> e em transformar ideias em produtos fiáveis e funcionais.`,
     expRole: "Estagiário de DevOps",
     expCompany: "Altice Labs · equipa de DevOps",
     expDesc:
@@ -106,8 +102,6 @@ const translations = {
     selectedWorkSub: "Projetos selecionados de unidades curriculares, trabalhos de grupo e projeto pessoal.",
     otherProjects: "Outros projetos",
     otherProjectsSub: "Projetos académicos e de equipa anteriores.",
-    otherNote:
-      "Repositórios privados — disponível para explicar a arquitetura e as partes que escrevi.",
     techAria: "Tecnologias",
     dateLinha: "Set 2026 – Jun 2027",
     dateOmni: "Nov – Dez 2026",
@@ -120,7 +114,7 @@ const translations = {
       "O meu trabalho: responsável pelo plugin de Avaliação; construí as regras de conformidade e o assistente jurídico de IA.",
     descLinha:
       "Plataforma de conformidade e segurança para PMEs portuguesas, para as ajudar a cumprir as regras europeias de cibersegurança (NIS2), proteção de dados (RGPD) e IA (AI Act). Arquitetura de plugins com core em Kotlin/Spring Boot, shell em React/TypeScript, backend-for-frontend (BFF), serviço de IA em Python e deploy com Docker.",
-    roleOmni: "O meu trabalho: DevOps Master da equipa — CI, deploy e observabilidade.",
+    roleOmni: "O meu trabalho: DevOps Master da equipa, com foco em CI, deploy e observabilidade.",
     descOmni:
       "Serviço de bicicletas elétricas partilhadas para um campus universitário: reservas curtas entre terminais e planos de aluguer com prioridades de lista de espera, penalizações e telemetria da frota. Construído com Java 21, Spring Boot 4, PostgreSQL 16, React 18, um simulador de frota MQTT (mensagens entre dispositivos) e pagamentos Stripe em modo de teste.",
     roleHoop:
@@ -143,8 +137,6 @@ const translations = {
       "Base de dados relacional para festivais e competições musicais, cobrindo desenho de esquema, chaves, restrições, triggers, procedimentos armazenados e funções definidas pelo utilizador.",
     viewGithub: "Ver no GitHub",
     viewMicrosite: "Microsite",
-    walkthrough: "Pedir uma explicação",
-    walkthroughSubject: "Pedido de explicação de projeto",
     backToTop: "Voltar ao topo",
     tagDatabase: "Design de bases de dados",
     degree: "Licenciatura em Engenharia Informática",
@@ -168,7 +160,6 @@ const ariaTranslatable = [...document.querySelectorAll("[data-i18n-aria]")];
 const altTranslatable = [...document.querySelectorAll("[data-i18n-alt]")];
 const langButtons = [...document.querySelectorAll("[data-set-lang]")];
 const metaDescription = document.querySelector('meta[name="description"]');
-const walkthroughLink = document.querySelector("[data-walkthrough-link]");
 
 let currentLang = "en";
 let words = [];
@@ -353,12 +344,6 @@ const applyLanguage = (lang) => {
   });
 
   renderStatement(currentLang);
-
-  if (walkthroughLink) {
-    walkthroughLink.href = `mailto:afonso.sardo@ua.pt?subject=${encodeURIComponent(
-      dict.walkthroughSubject
-    )}`;
-  }
 
   document.documentElement.classList.remove("lang-pt-pending");
 
