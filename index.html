@@ -81,7 +81,7 @@
     <div class="wrap header-inner">
       <a class="brand" href="#top">Afonso Santos</a>
       <div class="header-tools">
-        <a class="header-cv" href="main.pdf" download="Afonso-Santos-CV.pdf" aria-label="Download CV (English)" data-i18n-aria="cvAria"><span>CV</span><span class="cv-lang">(EN)</span></a>
+        <a class="header-cv" href="main.pdf" download="Afonso-Santos-CV.pdf"><span>CV</span><span class="cv-lang">(EN)</span></a>
         <div class="lang-switch" role="group" aria-label="Language" data-i18n-aria="languageLabel">
           <button type="button" data-set-lang="en" aria-pressed="true" lang="en">EN</button>
           <button type="button" data-set-lang="pt" aria-pressed="false" lang="pt">PT</button>
@@ -146,18 +146,12 @@
 
         <div class="project-list">
           <article class="project-card project-card--featured">
-            <div class="featured-media">
-              <a href="https://github.com/PEI-aLinha/alinha" tabindex="-1">
-                <img src="assets/alinha.webp" alt="aLinha AI assistant page for Rui: a greeting and suggestion cards to ask about next actions, assessment status, registering an asset, NIS2 and drafting a policy." width="1600" height="1000" loading="lazy" data-i18n-alt="altLinha">
-              </a>
+            <div class="featured-media featured-media--alinha">
+              <img src="assets/alinha.webp" alt="aLinha AI assistant page for Rui: a greeting and suggestion cards to ask about next actions, assessment status, registering an asset, NIS2 and drafting a policy." width="1600" height="1000" loading="lazy" data-i18n-alt="altLinha">
             </div>
             <div class="featured-body">
               <div class="project-title-row">
-                <h3>
-                  <a href="https://github.com/PEI-aLinha/alinha">
-                    aLinha
-                  </a>
-                </h3>
+                <h3>aLinha</h3>
                 <span class="project-period" data-i18n="dateLinha">Sep 2026 – Jun 2027</span>
               </div>
               <ul class="tech" aria-label="Technologies" data-i18n-aria="techAria">
@@ -185,18 +179,12 @@
           </article>
 
           <article class="project-card project-card--featured">
-            <div class="featured-media">
-              <a href="https://github.com/OmniCampus/OmniCampus" tabindex="-1">
-                <img src="assets/omnicampus.webp" alt="OmniCampus bike map on desktop and mobile: campus terminals with free bikes and docks, battery levels on the phone view." width="1600" height="854" loading="lazy" data-i18n-alt="altOmni">
-              </a>
+            <div class="featured-media featured-media--omni">
+              <img src="assets/omnicampus.webp" alt="OmniCampus bike map on desktop and mobile: campus terminals with free bikes and docks, battery levels on the phone view." width="1600" height="854" loading="lazy" data-i18n-alt="altOmni">
             </div>
             <div class="featured-body">
               <div class="project-title-row">
-                <h3>
-                  <a href="https://github.com/OmniCampus/OmniCampus">
-                    OmniCampus
-                  </a>
-                </h3>
+                <h3>OmniCampus</h3>
                 <span class="project-period" data-i18n="dateOmni">Nov – Dec 2026</span>
               </div>
               <ul class="tech" aria-label="Technologies" data-i18n-aria="techAria">
@@ -204,8 +192,10 @@
                 <li>Spring Boot</li>
                 <li>PostgreSQL</li>
                 <li>React</li>
+                <li>MQTT</li>
+                <li>Docker</li>
               </ul>
-              <p data-i18n="descOmni">Campus e-bike service for a university: short reservations between terminals and rental plans with waiting-list priorities, penalties and fleet telemetry. Built with Java 21, Spring Boot 4, PostgreSQL 16, React 18, an MQTT (device-messaging) fleet simulator and Stripe test payments.</p>
+              <p data-i18n="descOmni">Campus e-bike service for a university: short reservations between terminals and rental plans with waiting-list priorities, penalties and fleet telemetry. Built with Java 21, Spring Boot 4, PostgreSQL 16, React 18, an MQTT (device-messaging) fleet simulator, Stripe test payments and Docker deployment.</p>
               <p class="project-role" data-i18n="roleOmni">My work: DevOps Master for the team, focused on CI, deployment and observability.</p>
               <div class="card-foot">
                 <span class="card-links">
@@ -220,17 +210,11 @@
 
           <article class="project-card project-card--featured">
             <div class="featured-media">
-              <a href="https://github.com/afonsosantos11/hoopstats" tabindex="-1">
-                <img src="assets/hoopstats.webp" alt="HoopStats review screen: a basketball clip beside a confidence gauge, shot chart and confirm/scratch controls." width="1280" height="720" loading="lazy" data-i18n-alt="altHoop">
-              </a>
+              <img src="assets/hoopstats.webp" alt="HoopStats review screen: a basketball clip beside a confidence gauge, shot chart and confirm/scratch controls." width="1280" height="720" loading="lazy" data-i18n-alt="altHoop">
             </div>
             <div class="featured-body">
               <div class="project-title-row">
-                <h3>
-                  <a href="https://github.com/afonsosantos11/hoopstats">
-                    HoopStats
-                  </a>
-                </h3>
+                <h3>HoopStats</h3>
                 <span class="project-period" data-i18n="dateHoop">2026</span>
               </div>
               <ul class="tech" aria-label="Technologies" data-i18n-aria="techAria">
@@ -266,25 +250,13 @@
         <div class="project-grid project-grid--other">
           <article class="project-card">
             <div class="project-title-row">
-              <h3>Concurrent HTTP Server</h3>
-              <span class="project-period" data-i18n="dateHttp">Nov – Dec 2025</span>
-            </div>
-            <ul class="tech" aria-label="Technologies" data-i18n-aria="techAria">
-              <li>C</li>
-              <li>POSIX</li>
-              <li>Sockets</li>
-            </ul>
-            <p data-i18n="descHttp">Web server built from scratch in C: handles concurrent HTTP/1.1 requests with master-worker processes and thread pools, plus shared-memory statistics, a multithreaded LRU cache and thread-safe logging. Includes functional, concurrency and stress test scripts.</p>
-          </article>
-
-          <article class="project-card">
-            <div class="project-title-row">
               <h3>Async Priority Reverse Proxy</h3>
               <span class="project-period" data-i18n="dateProxy">Apr – May 2026</span>
             </div>
             <ul class="tech" aria-label="Technologies" data-i18n-aria="techAria">
               <li>Python</li>
               <li>FastAPI</li>
+              <li>WebSockets</li>
               <li>Docker</li>
             </ul>
             <p data-i18n="descProxy">Reverse proxy that routes requests by priority: selects backend pools, caches responses for a set time (TTL), checks backend health and exposes live WebSocket monitoring plus a TCP binary interface.</p>
@@ -298,10 +270,27 @@
             <ul class="tech" aria-label="Technologies" data-i18n-aria="techAria">
               <li>Java</li>
               <li>Spring Boot</li>
+              <li>React</li>
               <li>PostgreSQL</li>
               <li>RabbitMQ</li>
+              <li>Docker</li>
             </ul>
-            <p data-i18n="descParking">Parking management platform with Keycloak authentication, role-based access, RabbitMQ sensor ingestion, OpenAPI documentation, and automatic seeding of users, parks, sensors, and history into TimescaleDB.</p>
+            <p data-i18n="descParking">Parking management platform with a React UI, Keycloak authentication, role-based access, RabbitMQ sensor ingestion, OpenAPI documentation, automatic seeding of users, parks, sensors and history into TimescaleDB, and Docker deployment.</p>
+          </article>
+
+          <article class="project-card">
+            <div class="project-title-row">
+              <h3>Concurrent HTTP Server</h3>
+              <span class="project-period" data-i18n="dateHttp">Nov – Dec 2025</span>
+            </div>
+            <ul class="tech" aria-label="Technologies" data-i18n-aria="techAria">
+              <li>C</li>
+              <li>POSIX</li>
+              <li>Threads</li>
+              <li>Sockets</li>
+              <li>Linux</li>
+            </ul>
+            <p data-i18n="descHttp">Linux web server built from scratch in C: handles concurrent HTTP/1.1 requests with master-worker processes and thread pools, plus shared-memory statistics, a multithreaded LRU cache and thread-safe logging. Includes functional, concurrency and stress test scripts.</p>
           </article>
 
           <article class="project-card">
@@ -416,7 +405,6 @@ const translations = {
     heroRole: "Software engineering student at the University of Aveiro",
     heroAvailability: "Open to software engineering opportunities with a full‑stack focus",
     downloadCv: "Download CV (EN)",
-    cvAria: "Download CV (English)",
     emailAria: "Email Afonso Santos",
     githubAria: "GitHub profile",
     aboutLabel: "About",
@@ -443,7 +431,7 @@ const translations = {
       "Security-compliance platform for Portuguese SMEs, helping them meet European cybersecurity (NIS2), data-protection (GDPR) and AI (AI Act) rules. Plugin-based architecture with a Kotlin/Spring Boot core, React/TypeScript shell, backend-for-frontend (BFF), Python AI service and Docker deployment.",
     roleOmni: "My work: DevOps Master for the team, focused on CI, deployment and observability.",
     descOmni:
-      "Campus e-bike service for a university: short reservations between terminals and rental plans with waiting-list priorities, penalties and fleet telemetry. Built with Java 21, Spring Boot 4, PostgreSQL 16, React 18, an MQTT (device-messaging) fleet simulator and Stripe test payments.",
+      "Campus e-bike service for a university: short reservations between terminals and rental plans with waiting-list priorities, penalties and fleet telemetry. Built with Java 21, Spring Boot 4, PostgreSQL 16, React 18, an MQTT (device-messaging) fleet simulator, Stripe test payments and Docker deployment.",
     roleHoop: "Personal project: built the tracking pipeline, API, review flow and web UI.",
     descHoop:
       "Personal, local-first basketball stats app: upload game footage and get per-player and team stats from confirmed events. A semi-automatic pipeline handles player tracking, event detection, a review queue, shot charts and a plain HTML/CSS/JS web UI.",
@@ -454,11 +442,11 @@ const translations = {
     altOmni:
       "OmniCampus bike map on desktop and mobile: campus terminals with free bikes and docks, battery levels on the phone view.",
     descHttp:
-      "Web server built from scratch in C: handles concurrent HTTP/1.1 requests with master-worker processes and thread pools, plus shared-memory statistics, a multithreaded LRU cache and thread-safe logging. Includes functional, concurrency and stress test scripts.",
+      "Linux web server built from scratch in C: handles concurrent HTTP/1.1 requests with master-worker processes and thread pools, plus shared-memory statistics, a multithreaded LRU cache and thread-safe logging. Includes functional, concurrency and stress test scripts.",
     descProxy:
       "Reverse proxy that routes requests by priority: selects backend pools, caches responses for a set time (TTL), checks backend health and exposes live WebSocket monitoring plus a TCP binary interface.",
     descParking:
-      "Parking management platform with Keycloak authentication, role-based access, RabbitMQ sensor ingestion, OpenAPI documentation, and automatic seeding of users, parks, sensors, and history into TimescaleDB.",
+      "Parking management platform with a React UI, Keycloak authentication, role-based access, RabbitMQ sensor ingestion, OpenAPI documentation, automatic seeding of users, parks, sensors and history into TimescaleDB, and Docker deployment.",
     descFestival:
       "Relational database for music festivals and competitions, covering schema design, keys, constraints, triggers, stored procedures, and user-defined functions.",
     viewGithub: "View on GitHub",
@@ -490,7 +478,6 @@ const translations = {
     heroRole: "Estudante de Engenharia Informática na Universidade de Aveiro",
     heroAvailability: "Disponível para oportunidades em engenharia informática com foco em full‑stack",
     downloadCv: "Descarregar CV (EN)",
-    cvAria: "Descarregar CV (em inglês)",
     emailAria: "Enviar email a Afonso Santos",
     githubAria: "Perfil de GitHub",
     aboutLabel: "Sobre",
@@ -518,7 +505,7 @@ const translations = {
       "Plataforma de conformidade e segurança para PMEs portuguesas, para as ajudar a cumprir as regras europeias de cibersegurança (NIS2), proteção de dados (RGPD) e IA (AI Act). Arquitetura de plugins com core em Kotlin/Spring Boot, shell em React/TypeScript, backend-for-frontend (BFF), serviço de IA em Python e deploy com Docker.",
     roleOmni: "O meu trabalho: DevOps Master da equipa, com foco em CI, deploy e observabilidade.",
     descOmni:
-      "Serviço de bicicletas elétricas partilhadas para um campus universitário: reservas curtas entre terminais e planos de aluguer com prioridades de lista de espera, penalizações e telemetria da frota. Construído com Java 21, Spring Boot 4, PostgreSQL 16, React 18, um simulador de frota MQTT (mensagens entre dispositivos) e pagamentos Stripe em modo de teste.",
+      "Serviço de bicicletas elétricas partilhadas para um campus universitário: reservas curtas entre terminais e planos de aluguer com prioridades de lista de espera, penalizações e telemetria da frota. Construído com Java 21, Spring Boot 4, PostgreSQL 16, React 18, um simulador de frota MQTT (mensagens entre dispositivos), pagamentos Stripe em modo de teste e deploy com Docker.",
     roleHoop:
       "Projeto pessoal: construí o pipeline de análise, a API, o fluxo de revisão e a interface web.",
     descHoop:
@@ -530,11 +517,11 @@ const translations = {
     altOmni:
       "Mapa de bicicletas do OmniCampus no desktop e no telemóvel: terminais do campus com bicicletas e docas livres e níveis de bateria na vista do telemóvel.",
     descHttp:
-      "Servidor web construído de raiz em C: trata pedidos HTTP/1.1 concorrentes com processos master-worker e thread pools, estatísticas em memória partilhada, uma cache LRU multithread e registo seguro entre threads. Inclui scripts de testes funcionais, de concorrência e de stress.",
+      "Servidor web Linux construído de raiz em C: trata pedidos HTTP/1.1 concorrentes com processos master-worker e thread pools, estatísticas em memória partilhada, uma cache LRU multithread e registo seguro entre threads. Inclui scripts de testes funcionais, de concorrência e de stress.",
     descProxy:
       "Proxy reverso que encaminha pedidos por prioridade: seleciona pools de backends, guarda respostas em cache durante um tempo definido (TTL), verifica o estado dos backends e expõe monitorização em tempo real por WebSocket e uma interface binária TCP.",
     descParking:
-      "Plataforma de gestão de estacionamento com autenticação Keycloak, acesso por perfis, ingestão de dados de sensores via RabbitMQ, documentação OpenAPI e povoamento automático de utilizadores, parques, sensores e histórico em TimescaleDB.",
+      "Plataforma de gestão de estacionamento com interface React, autenticação Keycloak, acesso por perfis, ingestão de dados de sensores via RabbitMQ, documentação OpenAPI, povoamento automático de utilizadores, parques, sensores e histórico em TimescaleDB e deploy com Docker.",
     descFestival:
       "Base de dados relacional para festivais e competições musicais, cobrindo desenho de esquema, chaves, restrições, triggers, procedimentos armazenados e funções definidas pelo utilizador.",
     viewGithub: "Ver no GitHub",
@@ -553,33 +540,63 @@ const translations = {
   },
 };
     (function () {
-      let lang = "en";
+      const supported = ["en", "pt"];
+      const applyInlineLanguage = (lang) => {
+        const nextLang = supported.includes(lang) ? lang : "en";
+        const dict = translations[nextLang];
+        document.documentElement.lang = nextLang;
+        document.title = dict.title;
+        const meta = document.querySelector('meta[name="description"]');
+        if (meta) meta.setAttribute("content", dict.metaDescription);
+        document.querySelectorAll("[data-i18n]").forEach((element) => {
+          const value = dict[element.dataset.i18n];
+          if (value != null) element.textContent = value;
+        });
+        const statement = document.querySelector("[data-statement]");
+        if (statement) statement.innerHTML = dict.aboutHtml;
+        document.querySelectorAll("[data-i18n-aria]").forEach((element) => {
+          const value = dict[element.dataset.i18nAria];
+          if (value != null) element.setAttribute("aria-label", value);
+        });
+        document.querySelectorAll("[data-i18n-alt]").forEach((element) => {
+          const value = dict[element.dataset.i18nAlt];
+          if (value != null) element.setAttribute("alt", value);
+        });
+        document.querySelectorAll("[data-set-lang]").forEach((button) => {
+          button.setAttribute("aria-pressed", String(button.dataset.setLang === nextLang));
+        });
+        try {
+          localStorage.setItem("portfolio-lang", nextLang);
+        } catch {}
+      };
+
+      let saved = "en";
       try {
-        lang = localStorage.getItem("portfolio-lang") || "en";
+        saved = localStorage.getItem("portfolio-lang") || "en";
       } catch {}
-      if (lang !== "pt") return;
-      const dict = translations.pt;
-      document.documentElement.lang = "pt";
-      document.title = dict.title;
-      const meta = document.querySelector('meta[name="description"]');
-      if (meta) meta.setAttribute("content", dict.metaDescription);
-      document.querySelectorAll("[data-i18n]").forEach((element) => {
-        const value = dict[element.dataset.i18n];
-        if (value != null) element.textContent = value;
-      });
-      const statement = document.querySelector("[data-statement]");
-      if (statement) statement.innerHTML = dict.aboutHtml;
-      document.querySelectorAll("[data-i18n-aria]").forEach((element) => {
-        const value = dict[element.dataset.i18nAria];
-        if (value != null) element.setAttribute("aria-label", value);
-      });
-      document.querySelectorAll("[data-i18n-alt]").forEach((element) => {
-        const value = dict[element.dataset.i18nAlt];
-        if (value != null) element.setAttribute("alt", value);
-      });
+      if (saved === "pt") applyInlineLanguage("pt");
+
       document.querySelectorAll("[data-set-lang]").forEach((button) => {
-        button.setAttribute("aria-pressed", String(button.dataset.setLang === "pt"));
+        button.addEventListener("click", () => {
+          if (window.__portfolioReady) return;
+          applyInlineLanguage(button.dataset.setLang);
+        });
       });
+
+      const header = document.querySelector(".header-inner");
+      const brand = header?.querySelector(".brand");
+      const nav = header?.querySelector(".site-nav");
+      const tools = header?.querySelector(".header-tools");
+      if (header && brand && nav && tools) {
+        const mobile = window.matchMedia("(max-width: 860px)");
+        const orderHeader = () => {
+          const order = mobile.matches ? [brand, tools, nav] : [brand, nav, tools];
+          order.forEach((element) => header.appendChild(element));
+        };
+        orderHeader();
+        if (mobile.addEventListener) mobile.addEventListener("change", orderHeader);
+        else if (mobile.addListener) mobile.addListener(orderHeader);
+      }
     })();
   </script>
   <script src="script.js" defer></script>

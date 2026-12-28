@@ -199,3 +199,4 @@ try {
   savedLang = localStorage.getItem(STORAGE_KEY);
 } catch {}
 applyLanguage(SUPPORTED.includes(savedLang) ? savedLang : "en");
+window.__portfolioReady = true;
