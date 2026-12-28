@@ -28,10 +28,13 @@ const translations = {
     otherProjects: "Other projects",
     otherProjectsSub: "More coursework and team builds.",
     techAria: "Technologies",
+    roleLinha: "My work: owned the Assessment plugin and built compliance rules and the AI legal assistant.",
     descLinha:
       "CISO-as-a-Service for Portuguese SMEs, covering NIS2, GDPR and the AI Act. Plugin-based platform with a Kotlin/Spring Boot core, React/TypeScript shell, BFF, Python AI service and Docker deployment.",
+    roleOmni: "My work: DevOps Master for the team — CI, deployment and observability.",
     descOmni:
-      "Campus e-bike service for a university: short reservations between terminals and rental plans with waiting-list priorities, penalties and fleet telemetry. Built with Java 21, Spring Boot 4, PostgreSQL 16, React 18, an MQTT fleet simulator and Stripe test payments; I was the team's DevOps Master.",
+      "Campus e-bike service for a university: short reservations between terminals and rental plans with waiting-list priorities, penalties and fleet telemetry. Built with Java 21, Spring Boot 4, PostgreSQL 16, React 18, an MQTT fleet simulator and Stripe test payments.",
+    roleHoop: "Personal project: built the tracking pipeline, API, review flow and web UI.",
     descHoop:
       "Personal, local-first basketball stats app: upload game footage and get per-player and team stats from confirmed events. Assisted-auto pipeline with player tracking, event detectors, a review queue, shot charts and a plain HTML/CSS/JS web UI.",
     altHoop:
@@ -91,10 +94,15 @@ const translations = {
     otherProjects: "Outros projetos",
     otherProjectsSub: "Mais trabalhos de unidades curriculares e de grupo.",
     techAria: "Tecnologias",
+    roleLinha:
+      "O meu trabalho: responsável pelo plugin de Avaliação; construí as regras de conformidade e o assistente jurídico de IA.",
     descLinha:
       "CISO-as-a-Service para PMEs portuguesas, cobrindo NIS2, RGPD e o AI Act. Plataforma de plugins com core em Kotlin/Spring Boot, shell em React/TypeScript, BFF, serviço de IA em Python e deploy com Docker.",
+    roleOmni: "O meu trabalho: DevOps Master da equipa — CI, deploy e observabilidade.",
     descOmni:
-      "Serviço de bicicletas elétricas partilhadas para um campus universitário: reservas curtas entre terminais e planos de aluguer com prioridades de lista de espera, penalizações e telemetria da frota. Construído com Java 21, Spring Boot 4, PostgreSQL 16, React 18, um simulador de frota MQTT e pagamentos Stripe em modo de teste; fui DevOps Master da equipa.",
+      "Serviço de bicicletas elétricas partilhadas para um campus universitário: reservas curtas entre terminais e planos de aluguer com prioridades de lista de espera, penalizações e telemetria da frota. Construído com Java 21, Spring Boot 4, PostgreSQL 16, React 18, um simulador de frota MQTT e pagamentos Stripe em modo de teste.",
+    roleHoop:
+      "Projeto pessoal: construí o pipeline de análise, a API, o fluxo de revisão e a interface web.",
     descHoop:
       "Aplicação pessoal e local-first para estatísticas de basquetebol: carrega vídeos de jogos e obtém estatísticas por jogador e de equipa a partir de eventos confirmados. Pipeline assisted-auto com tracking de jogadores, detetores de eventos, fila de revisão, shot charts e uma interface web simples em HTML/CSS/JS.",
     altHoop:
@@ -201,7 +209,20 @@ const renderStatement = (lang) => {
   updateStatement();
 };
 
+const siteNav = document.querySelector(".site-nav");
 const navLinks = [...document.querySelectorAll('.site-nav a[href^="#"]')];
+
+const revealNavLink = (link) => {
+  if (!siteNav || !link) return;
+  const navRect = siteNav.getBoundingClientRect();
+  const linkRect = link.getBoundingClientRect();
+  if (linkRect.left < navRect.left) {
+    siteNav.scrollLeft -= navRect.left - linkRect.left;
+  } else if (linkRect.right > navRect.right) {
+    siteNav.scrollLeft += linkRect.right - navRect.right;
+  }
+};
+
 const navSections = [
   ["about", "#about"],
   ["work", "#work"],
@@ -232,6 +253,7 @@ const updateActiveNav = () => {
   navLinks.forEach((link) => {
     if (link.getAttribute("href") === activeHref) {
       link.setAttribute("aria-current", "true");
+      revealNavLink(link);
     } else {
       link.removeAttribute("aria-current");
     }
@@ -244,6 +266,10 @@ const onNavScroll = () => {
 
 window.addEventListener("scroll", onNavScroll, { passive: true });
 window.addEventListener("resize", updateActiveNav);
+siteNav?.addEventListener("focusin", (event) => {
+  const link = event.target.closest("a");
+  if (link) revealNavLink(link);
+});
 updateActiveNav();
 
 const applyLanguage = (lang) => {

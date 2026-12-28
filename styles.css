@@ -525,6 +525,12 @@ main[id] {
   text-wrap: pretty;
 }
 
+.featured-body > p.project-role {
+  margin-bottom: 10px;
+  color: var(--ink);
+  font-weight: 600;
+}
+
 .card-foot {
   display: flex;
   flex-wrap: wrap;
@@ -742,6 +748,7 @@ main[id] {
     order: 3;
     flex: 0 0 100%;
     width: 100%;
+    flex-wrap: wrap;
     gap: 0 18px;
     padding-block: 6px;
     border-top: 1px solid var(--line);
