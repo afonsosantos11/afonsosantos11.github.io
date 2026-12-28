@@ -69,6 +69,9 @@
     <symbol id="i-arrow" viewBox="0 0 16 16">
       <path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
     </symbol>
+    <symbol id="i-down" viewBox="0 0 16 16">
+      <path d="M8 3v9m0 0 4-4m-4 4-4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
     <symbol id="i-github" viewBox="0 0 24 24">
       <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" fill="currentColor"/>
     </symbol>
@@ -122,7 +125,9 @@
 
     <section class="section" id="about">
       <div class="wrap">
-        <h2 class="label" data-i18n="aboutLabel">About</h2>
+        <div class="section-head">
+          <h2 data-i18n="aboutLabel">About</h2>
+        </div>
         <p class="statement" data-statement>
           I'm a <strong>Software Engineering</strong> student at the University of Aveiro with a broad interest in software development. I'm learning about full-stack development and software engineering through coursework and projects. I'm looking for opportunities to contribute to real products and grow as a software engineer.
         </p>
@@ -137,13 +142,15 @@
         </div>
 
         <div class="project-list">
-          <article class="project-card project-card--featured card-clickable">
+          <article class="project-card project-card--featured">
             <div class="featured-media">
-              <img src="assets/alinha.webp" alt="aLinha AI assistant page for Rui: a greeting and suggestion cards to ask about next actions, assessment status, registering an asset, NIS2 and drafting a policy." width="1600" height="1000" loading="lazy" data-i18n-alt="altLinha">
+              <a href="https://github.com/PEI-aLinha/alinha" target="_blank" rel="noopener" tabindex="-1">
+                <img src="assets/alinha.webp" alt="aLinha AI assistant page for Rui: a greeting and suggestion cards to ask about next actions, assessment status, registering an asset, NIS2 and drafting a policy." width="1600" height="1000" loading="lazy" data-i18n-alt="altLinha">
+              </a>
             </div>
             <div class="featured-body">
               <h3>
-                <a class="card-title-link" href="https://github.com/PEI-aLinha/alinha" target="_blank" rel="noopener">
+                <a href="https://github.com/PEI-aLinha/alinha" target="_blank" rel="noopener">
                   aLinha
                 </a>
               </h3>
@@ -163,13 +170,15 @@
             </div>
           </article>
 
-          <article class="project-card project-card--featured card-clickable">
+          <article class="project-card project-card--featured">
             <div class="featured-media">
-              <img src="assets/omnicampus.webp" alt="OmniCampus bike map on desktop and mobile: campus terminals with free bikes and docks, battery levels on the phone view." width="1600" height="854" loading="lazy" data-i18n-alt="altOmni">
+              <a href="https://github.com/OmniCampus/OmniCampus" target="_blank" rel="noopener" tabindex="-1">
+                <img src="assets/omnicampus.webp" alt="OmniCampus bike map on desktop and mobile: campus terminals with free bikes and docks, battery levels on the phone view." width="1600" height="854" loading="lazy" data-i18n-alt="altOmni">
+              </a>
             </div>
             <div class="featured-body">
               <h3>
-                <a class="card-title-link" href="https://github.com/OmniCampus/OmniCampus" target="_blank" rel="noopener">
+                <a href="https://github.com/OmniCampus/OmniCampus" target="_blank" rel="noopener">
                   OmniCampus
                 </a>
               </h3>
@@ -185,13 +194,15 @@
             </div>
           </article>
 
-          <article class="project-card project-card--featured card-clickable">
+          <article class="project-card project-card--featured">
             <div class="featured-media">
-              <img src="assets/hoopstats.webp" alt="HoopStats review screen: a basketball clip beside a confidence gauge, shot chart and confirm/scratch controls." width="1280" height="720" loading="lazy" data-i18n-alt="altHoop">
+              <a href="https://github.com/afonsosantos11/hoopstats" target="_blank" rel="noopener" tabindex="-1">
+                <img src="assets/hoopstats.webp" alt="HoopStats review screen: a basketball clip beside a confidence gauge, shot chart and confirm/scratch controls." width="1280" height="720" loading="lazy" data-i18n-alt="altHoop">
+              </a>
             </div>
             <div class="featured-body">
               <h3>
-                <a class="card-title-link" href="https://github.com/afonsosantos11/hoopstats" target="_blank" rel="noopener">
+                <a href="https://github.com/afonsosantos11/hoopstats" target="_blank" rel="noopener">
                   HoopStats
                 </a>
               </h3>
@@ -272,17 +283,13 @@
         </div>
 
         <div class="project-grid project-grid--other">
-          <article class="project-card card-clickable">
-            <h3>
-              <a class="card-title-link" href="https://github.com/afonsosantos11/concurrent-http-server" target="_blank" rel="noopener">
-                Concurrent HTTP Server
-              </a>
-            </h3>
+          <article class="project-card">
+            <h3>Concurrent HTTP Server</h3>
             <p data-i18n="descHttp">HTTP/1.1 server built from scratch with master-worker processes, thread pools, shared-memory statistics, a multithreaded LRU cache, and thread-safe logging. Includes functional, concurrency, and stress test scripts.</p>
             <div class="card-foot">
-              <a class="card-link" href="https://github.com/afonsosantos11/concurrent-http-server" target="_blank" rel="noopener">
-                <span data-i18n="viewGithub">View on GitHub</span>
-                <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+              <a class="card-link" href="#contact">
+                <span data-i18n="walkthrough">Walkthrough on request</span>
+                <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg>
               </a>
             </div>
           </article>
@@ -293,7 +300,7 @@
             <div class="card-foot">
               <a class="card-link" href="#contact">
                 <span data-i18n="walkthrough">Walkthrough on request</span>
-                <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+                <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg>
               </a>
             </div>
           </article>
@@ -304,22 +311,18 @@
             <div class="card-foot">
               <a class="card-link" href="#contact">
                 <span data-i18n="walkthrough">Walkthrough on request</span>
-                <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+                <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg>
               </a>
             </div>
           </article>
 
-          <article class="project-card card-clickable">
-            <h3>
-              <a class="card-title-link" href="https://github.com/afonsosantos11/ProjetoFBD" target="_blank" rel="noopener">
-                Festival Manager
-              </a>
-            </h3>
+          <article class="project-card">
+            <h3>Festival Manager</h3>
             <p data-i18n="descFestival">Relational database for music festivals and competitions, covering schema design, keys, constraints, triggers, stored procedures, and user-defined functions.</p>
             <div class="card-foot">
-              <a class="card-link" href="https://github.com/afonsosantos11/ProjetoFBD" target="_blank" rel="noopener">
-                <span data-i18n="viewGithub">View on GitHub</span>
-                <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+              <a class="card-link" href="#contact">
+                <span data-i18n="walkthrough">Walkthrough on request</span>
+                <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg>
               </a>
             </div>
           </article>

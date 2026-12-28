@@ -201,6 +201,51 @@ const renderStatement = (lang) => {
   updateStatement();
 };
 
+const navLinks = [...document.querySelectorAll('.site-nav a[href^="#"]')];
+const navSections = [
+  ["about", "#about"],
+  ["work", "#work"],
+  ["experience", "#experience"],
+  ["education", "#education"],
+  ["other", "#work"],
+  ["contact", "#contact"],
+]
+  .map(([id, href]) => ({ section: document.getElementById(id), href }))
+  .filter((item) => item.section);
+let navFrame = 0;
+
+const updateActiveNav = () => {
+  navFrame = 0;
+  const marker = window.scrollY + window.innerHeight * 0.35;
+  const atBottom =
+    window.innerHeight + window.scrollY >=
+    document.documentElement.scrollHeight - 2;
+  let activeHref = null;
+  navSections.forEach(({ section, href }) => {
+    if (section.getBoundingClientRect().top + window.scrollY <= marker) {
+      activeHref = href;
+    }
+  });
+  if (atBottom && navSections.length) {
+    activeHref = navSections[navSections.length - 1].href;
+  }
+  navLinks.forEach((link) => {
+    if (link.getAttribute("href") === activeHref) {
+      link.setAttribute("aria-current", "true");
+    } else {
+      link.removeAttribute("aria-current");
+    }
+  });
+};
+
+const onNavScroll = () => {
+  if (!navFrame) navFrame = requestAnimationFrame(updateActiveNav);
+};
+
+window.addEventListener("scroll", onNavScroll, { passive: true });
+window.addEventListener("resize", updateActiveNav);
+updateActiveNav();
+
 const applyLanguage = (lang) => {
   const nextLang = SUPPORTED.includes(lang) ? lang : "en";
   const dict = translations[nextLang];
