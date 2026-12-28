@@ -2,8 +2,6 @@
 
 Source for my one-page software engineering portfolio, published at [afonsosantos11.github.io](https://afonsosantos11.github.io).
 
-<a href="https://afonsosantos11.github.io"><img src="assets/preview.png" alt="Preview of the Afonso Santos portfolio site" width="720"></a>
-
 ## Run locally
 
 ```sh
