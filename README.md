@@ -16,7 +16,7 @@ Software development, web applications and systems - Java, Python, C.
 
 </div>
 
-I'm learning about full-stack development and software engineering through coursework and projects.
+I build software across web applications, APIs, databases, and systems through coursework and team projects.
 
 **Looking for opportunities in software engineering.** Based in Aveiro, Portugal.
 
