@@ -12,35 +12,41 @@ const translations = {
     navEducation: "Education",
     navContact: "Contact",
     heroRole: "Software engineering student at the University of Aveiro",
-    heroAvailability: "Open to software engineering opportunities",
+    heroAvailability: "Open to software engineering opportunities — full-stack focus",
     downloadCv: "Download CV (EN)",
     cvAria: "Download CV (English)",
     emailAria: "Email Afonso Santos",
     githubAria: "GitHub profile",
     aboutLabel: "About",
-    aboutHtml: `I build software across web applications, APIs, databases, and systems — through coursework and team projects. I'm especially interested in <strong>full-stack development</strong> and I'm looking for opportunities to contribute to real products and grow as a software engineer.`,
+    aboutHtml: `I build software across web applications, APIs, databases, and systems — through coursework and team projects. I'm especially interested in <strong>full-stack development</strong> and in turning ideas into reliable, working products.`,
     expRole: "DevOps Intern",
-    expCompany: "Altice Labs · DevOps team · Aveiro,\u00a0Portugal",
+    expCompany: "Altice Labs · DevOps team",
     expDesc:
       "Replaced the sudo rules of a product Linux user with polkit rules to make permissions more restrictive and improve security.",
-    expType: "On-site",
-    expDate: "Aug 2026",
+    expDate: "Aug 2026 · 1 month",
     selectedWork: "Selected work",
-    selectedWorkSub: "A few projects from coursework and team\u00a0builds.",
+    selectedWorkSub: "Selected projects from coursework, team builds and personal work.",
     otherProjects: "Other projects",
     otherProjectsSub: "Earlier academic and team projects.",
     otherNote:
       "Private repositories — happy to walk through the architecture and the parts I wrote.",
     techAria: "Technologies",
+    dateLinha: "Sep 2026 – Jun 2027",
+    dateOmni: "Nov – Dec 2026",
+    dateHoop: "2026",
+    dateHttp: "Nov – Dec 2025",
+    dateProxy: "Apr – May 2026",
+    dateParking: "Feb – May 2026",
+    dateFestival: "Oct – Dec 2025",
     roleLinha: "My work: owned the Assessment plugin and built compliance rules and the AI legal assistant.",
     descLinha:
-      "CISO-as-a-Service for Portuguese SMEs, covering NIS2, GDPR and the AI Act. Plugin-based platform with a Kotlin/Spring Boot core, React/TypeScript shell, BFF, Python AI service and Docker deployment.",
+      "Security-compliance platform for Portuguese SMEs, helping them meet European cybersecurity (NIS2), data-protection (GDPR) and AI (AI Act) rules. Plugin-based architecture with a Kotlin/Spring Boot core, React/TypeScript shell, backend-for-frontend (BFF), Python AI service and Docker deployment.",
     roleOmni: "My work: DevOps Master for the team — CI, deployment and observability.",
     descOmni:
-      "Campus e-bike service for a university: short reservations between terminals and rental plans with waiting-list priorities, penalties and fleet telemetry. Built with Java 21, Spring Boot 4, PostgreSQL 16, React 18, an MQTT fleet simulator and Stripe test payments.",
+      "Campus e-bike service for a university: short reservations between terminals and rental plans with waiting-list priorities, penalties and fleet telemetry. Built with Java 21, Spring Boot 4, PostgreSQL 16, React 18, an MQTT (device-messaging) fleet simulator and Stripe test payments.",
     roleHoop: "Personal project: built the tracking pipeline, API, review flow and web UI.",
     descHoop:
-      "Personal, local-first basketball stats app: upload game footage and get per-player and team stats from confirmed events. Assisted-auto pipeline with player tracking, event detectors, a review queue, shot charts and a plain HTML/CSS/JS web UI.",
+      "Personal, local-first basketball stats app: upload game footage and get per-player and team stats from confirmed events. A semi-automatic pipeline handles player tracking, event detection, a review queue, shot charts and a plain HTML/CSS/JS web UI.",
     altHoop:
       "HoopStats review screen: a basketball clip beside a confidence gauge, shot chart and confirm/scratch controls.",
     altLinha:
@@ -48,9 +54,9 @@ const translations = {
     altOmni:
       "OmniCampus bike map on desktop and mobile: campus terminals with free bikes and docks, battery levels on the phone view.",
     descHttp:
-      "HTTP/1.1 server built from scratch with master-worker processes, thread pools, shared-memory statistics, a multithreaded LRU cache, and thread-safe logging. Includes functional, concurrency, and stress test scripts.",
+      "Web server built from scratch in C: handles concurrent HTTP/1.1 requests with master-worker processes and thread pools, plus shared-memory statistics, a multithreaded LRU cache and thread-safe logging. Includes functional, concurrency and stress test scripts.",
     descProxy:
-      "Asynchronous reverse proxy with priority-based request scheduling, backend pool selection, TTL response caching, health checks, live WebSocket monitoring, and a TCP binary interface.",
+      "Reverse proxy that routes requests by priority: selects backend pools, caches responses for a set time (TTL), checks backend health and exposes live WebSocket monitoring plus a TCP binary interface.",
     descParking:
       "Parking management platform with Keycloak authentication, role-based access, RabbitMQ sensor ingestion, OpenAPI documentation, and automatic seeding of users, parks, sensors, and history into TimescaleDB.",
     descFestival:
@@ -58,14 +64,15 @@ const translations = {
     viewGithub: "View on GitHub",
     viewMicrosite: "Microsite",
     walkthrough: "Request a walkthrough",
+    walkthroughSubject: "Project walkthrough request",
     backToTop: "Back to top",
     tagDatabase: "Database design",
     degree: "Bachelor's in Software Engineering",
     school: "University of Aveiro",
-    eduDate1: "Sep 2024 - Present",
+    eduDate1: "Sep 2024 – Present",
     highSchool: "High School Education, Sciences",
     highSchoolName: "Dr. Mário Sacramento Secondary School",
-    eduDate2: "Sep 2021 - Jun 2024",
+    eduDate2: "Sep 2021 – Jun 2024",
     contactTitle: "Let's talk.",
     contactLede:
       "I'm open to opportunities in software engineering and happy to talk about my work or answer any questions.",
@@ -83,37 +90,43 @@ const translations = {
     navEducation: "Formação",
     navContact: "Contacto",
     heroRole: "Estudante de Engenharia Informática na Universidade de Aveiro",
-    heroAvailability: "Disponível para oportunidades em engenharia informática",
+    heroAvailability: "Disponível para oportunidades em engenharia informática — foco em full-stack",
     downloadCv: "Descarregar CV (EN)",
     cvAria: "Descarregar CV (em inglês)",
     emailAria: "Enviar email a Afonso Santos",
     githubAria: "Perfil de GitHub",
     aboutLabel: "Sobre",
-    aboutHtml: `Construo software em aplicações web, APIs, bases de dados e sistemas — através de unidades curriculares e projetos de equipa. Tenho especial interesse em <strong>desenvolvimento full-stack</strong> e procuro oportunidades para contribuir para produtos reais e crescer como engenheiro informático.`,
+    aboutHtml: `Construo software em aplicações web, APIs, bases de dados e sistemas — através de unidades curriculares e projetos de equipa. Tenho especial interesse em <strong>desenvolvimento full-stack</strong> e em transformar ideias em produtos fiáveis e funcionais.`,
     expRole: "Estagiário de DevOps",
-    expCompany: "Altice Labs · equipa de DevOps · Aveiro,\u00a0Portugal",
+    expCompany: "Altice Labs · equipa de DevOps",
     expDesc:
       "Substituí as regras de sudo de um utilizador Linux do produto por regras de polkit, tornando as permissões mais restritivas e melhorando a segurança.",
-    expType: "Presencial",
-    expDate: "Ago 2026",
+    expDate: "Ago 2026 · 1 mês",
     selectedWork: "Projetos selecionados",
-    selectedWorkSub: "Alguns projetos de unidades curriculares e trabalhos de grupo.",
+    selectedWorkSub: "Projetos selecionados de unidades curriculares, trabalhos de grupo e projeto pessoal.",
     otherProjects: "Outros projetos",
     otherProjectsSub: "Projetos académicos e de equipa anteriores.",
     otherNote:
       "Repositórios privados — disponível para explicar a arquitetura e as partes que escrevi.",
     techAria: "Tecnologias",
+    dateLinha: "Set 2026 – Jun 2027",
+    dateOmni: "Nov – Dez 2026",
+    dateHoop: "2026",
+    dateHttp: "Nov – Dez 2025",
+    dateProxy: "Abr – Mai 2026",
+    dateParking: "Fev – Mai 2026",
+    dateFestival: "Out – Dez 2025",
     roleLinha:
       "O meu trabalho: responsável pelo plugin de Avaliação; construí as regras de conformidade e o assistente jurídico de IA.",
     descLinha:
-      "CISO-as-a-Service para PMEs portuguesas, cobrindo NIS2, RGPD e o AI Act. Plataforma de plugins com core em Kotlin/Spring Boot, shell em React/TypeScript, BFF, serviço de IA em Python e deploy com Docker.",
+      "Plataforma de conformidade e segurança para PMEs portuguesas, para as ajudar a cumprir as regras europeias de cibersegurança (NIS2), proteção de dados (RGPD) e IA (AI Act). Arquitetura de plugins com core em Kotlin/Spring Boot, shell em React/TypeScript, backend-for-frontend (BFF), serviço de IA em Python e deploy com Docker.",
     roleOmni: "O meu trabalho: DevOps Master da equipa — CI, deploy e observabilidade.",
     descOmni:
-      "Serviço de bicicletas elétricas partilhadas para um campus universitário: reservas curtas entre terminais e planos de aluguer com prioridades de lista de espera, penalizações e telemetria da frota. Construído com Java 21, Spring Boot 4, PostgreSQL 16, React 18, um simulador de frota MQTT e pagamentos Stripe em modo de teste.",
+      "Serviço de bicicletas elétricas partilhadas para um campus universitário: reservas curtas entre terminais e planos de aluguer com prioridades de lista de espera, penalizações e telemetria da frota. Construído com Java 21, Spring Boot 4, PostgreSQL 16, React 18, um simulador de frota MQTT (mensagens entre dispositivos) e pagamentos Stripe em modo de teste.",
     roleHoop:
       "Projeto pessoal: construí o pipeline de análise, a API, o fluxo de revisão e a interface web.",
     descHoop:
-      "Aplicação pessoal e local-first (dados no dispositivo) para estatísticas de basquetebol: carrega vídeos de jogos e obtém estatísticas por jogador e de equipa a partir de eventos confirmados. Pipeline semiautomático com rastreio de jogadores, detetores de eventos, fila de revisão, mapas de lançamento e uma interface web simples em HTML/CSS/JS.",
+      "Aplicação pessoal e local-first (dados no dispositivo) para estatísticas de basquetebol: carrega vídeos de jogos e obtém estatísticas por jogador e de equipa a partir de eventos confirmados. Um pipeline semiautomático trata do rastreio de jogadores, deteção de eventos, fila de revisão, mapas de lançamento e uma interface web simples em HTML/CSS/JS.",
     altHoop:
       "Ecrã de revisão do HoopStats: um clipe de basquetebol ao lado de uma barra de confiança, mapa de lançamentos e botões de confirmar/descartar.",
     altLinha:
@@ -121,9 +134,9 @@ const translations = {
     altOmni:
       "Mapa de bicicletas do OmniCampus no desktop e no telemóvel: terminais do campus com bicicletas e docas livres e níveis de bateria na vista do telemóvel.",
     descHttp:
-      "Servidor HTTP/1.1 construído de raiz com processos master-worker, thread pools, estatísticas em memória partilhada, uma cache LRU multithread e registo seguro entre threads. Inclui scripts de testes funcionais, de concorrência e de stress.",
+      "Servidor web construído de raiz em C: trata pedidos HTTP/1.1 concorrentes com processos master-worker e thread pools, estatísticas em memória partilhada, uma cache LRU multithread e registo seguro entre threads. Inclui scripts de testes funcionais, de concorrência e de stress.",
     descProxy:
-      "Proxy reverso assíncrono com agendamento de pedidos por prioridade, seleção do pool de backends, cache de respostas com TTL, verificações de estado, monitorização em tempo real por WebSocket e uma interface binária TCP.",
+      "Proxy reverso que encaminha pedidos por prioridade: seleciona pools de backends, guarda respostas em cache durante um tempo definido (TTL), verifica o estado dos backends e expõe monitorização em tempo real por WebSocket e uma interface binária TCP.",
     descParking:
       "Plataforma de gestão de estacionamento com autenticação Keycloak, acesso por perfis, ingestão de dados de sensores via RabbitMQ, documentação OpenAPI e povoamento automático de utilizadores, parques, sensores e histórico em TimescaleDB.",
     descFestival:
@@ -131,14 +144,15 @@ const translations = {
     viewGithub: "Ver no GitHub",
     viewMicrosite: "Microsite",
     walkthrough: "Pedir uma explicação",
+    walkthroughSubject: "Pedido de explicação de projeto",
     backToTop: "Voltar ao topo",
     tagDatabase: "Design de bases de dados",
     degree: "Licenciatura em Engenharia Informática",
     school: "Universidade de Aveiro",
-    eduDate1: "Set 2024 - Presente",
+    eduDate1: "Set 2024 – Presente",
     highSchool: "Ensino Secundário, Ciências",
     highSchoolName: "Escola Secundária Dr. Mário Sacramento",
-    eduDate2: "Set 2021 - Jun 2024",
+    eduDate2: "Set 2021 – Jun 2024",
     contactTitle: "Vamos falar.",
     contactLede:
       "Estou aberto a oportunidades em engenharia informática e disponível para falar sobre o meu trabalho ou responder a qualquer pergunta.",
@@ -154,30 +168,43 @@ const ariaTranslatable = [...document.querySelectorAll("[data-i18n-aria]")];
 const altTranslatable = [...document.querySelectorAll("[data-i18n-alt]")];
 const langButtons = [...document.querySelectorAll("[data-set-lang]")];
 const metaDescription = document.querySelector('meta[name="description"]');
+const walkthroughLink = document.querySelector("[data-walkthrough-link]");
 
 let currentLang = "en";
 let words = [];
 let statementObserver = null;
+let statementPending = false;
 
 const revealStatement = () => {
+  statementPending = false;
   words.forEach((word) => word.classList.add("is-on"));
+  statementObserver?.disconnect();
 };
+
+const onStatementScroll = () => {
+  if (statementPending && window.scrollY > 0) revealStatement();
+};
+
+window.addEventListener("scroll", onStatementScroll, { passive: true });
 
 const observeStatement = () => {
   if (!statement || !words.length) return;
   if (statementObserver) statementObserver.disconnect();
+  statementPending = false;
   if (!("IntersectionObserver" in window)) {
     revealStatement();
     return;
   }
   statementObserver = new IntersectionObserver(
     (entries) => {
-      if (entries.some((entry) => entry.isIntersecting)) {
+      if (!entries.some((entry) => entry.isIntersecting)) return;
+      if (window.scrollY > 0) {
         revealStatement();
-        statementObserver?.disconnect();
+      } else {
+        statementPending = true;
       }
     },
-    { threshold: 0.35 }
+    { threshold: 0.8 }
   );
   statementObserver.observe(statement);
 };
@@ -203,6 +230,7 @@ const renderStatement = (lang) => {
       for (const token of tokens) {
         const span = document.createElement("span");
         span.className = "sw" + (accent ? " is-accent" : "");
+        span.style.transitionDelay = `${Math.min(words.length * 10, 400)}ms`;
         span.textContent = token + " ";
         fragment.appendChild(span);
         words.push(span);
@@ -223,6 +251,13 @@ const renderStatement = (lang) => {
 const siteNav = document.querySelector(".site-nav");
 const navLinks = [...document.querySelectorAll('.site-nav a[href^="#"]')];
 
+const updateNavOverflow = () => {
+  if (!siteNav) return;
+  const max = siteNav.scrollWidth - siteNav.clientWidth;
+  siteNav.classList.toggle("is-scrollable-left", siteNav.scrollLeft > 1);
+  siteNav.classList.toggle("is-scrollable-right", max - siteNav.scrollLeft > 1);
+};
+
 const revealNavLink = (link) => {
   if (!siteNav || !link) return;
   const navRect = siteNav.getBoundingClientRect();
@@ -232,6 +267,7 @@ const revealNavLink = (link) => {
   } else if (linkRect.right > navRect.right) {
     siteNav.scrollLeft += linkRect.right - navRect.right;
   }
+  updateNavOverflow();
 };
 
 const navSections = [
@@ -276,12 +312,17 @@ const onNavScroll = () => {
 };
 
 window.addEventListener("scroll", onNavScroll, { passive: true });
-window.addEventListener("resize", updateActiveNav);
+window.addEventListener("resize", () => {
+  updateActiveNav();
+  updateNavOverflow();
+});
+siteNav?.addEventListener("scroll", updateNavOverflow, { passive: true });
 siteNav?.addEventListener("focusin", (event) => {
   const link = event.target.closest("a");
   if (link) revealNavLink(link);
 });
 updateActiveNav();
+updateNavOverflow();
 
 const applyLanguage = (lang) => {
   const nextLang = SUPPORTED.includes(lang) ? lang : "en";
@@ -312,6 +353,14 @@ const applyLanguage = (lang) => {
   });
 
   renderStatement(currentLang);
+
+  if (walkthroughLink) {
+    walkthroughLink.href = `mailto:afonso.sardo@ua.pt?subject=${encodeURIComponent(
+      dict.walkthroughSubject
+    )}`;
+  }
+
+  document.documentElement.classList.remove("lang-pt-pending");
 
   try {
     localStorage.setItem(STORAGE_KEY, currentLang);

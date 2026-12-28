@@ -24,7 +24,7 @@ I'm learning about full-stack development and software engineering through cours
 
 | Project | What it does | Stack |
 | --- | --- | --- |
-| [aLinha](https://github.com/PEI-aLinha/alinha) ([microsite](https://pei-alinha.github.io/)) | CISO-as-a-Service for Portuguese SMEs (NIS2, GDPR, AI Act): plugin-based platform with a Kotlin/Spring Boot core, React/TypeScript shell, BFF, Python AI service and Docker deployment. | `Kotlin` `Spring Boot` `React` `TypeScript` `Docker` |
+| [aLinha](https://github.com/PEI-aLinha/alinha) ([microsite](https://pei-alinha.github.io/)) | Security-compliance platform for Portuguese SMEs (NIS2, GDPR, AI Act): plugin-based architecture with a Kotlin/Spring Boot core, React/TypeScript shell, backend-for-frontend (BFF), Python AI service and Docker deployment. | `Kotlin` `Spring Boot` `React` `TypeScript` `Python` `Docker` |
 | [OmniCampus](https://github.com/OmniCampus/OmniCampus) | Campus e-bike service: short reservations between terminals and rental plans with waiting-list priorities, penalties and fleet telemetry. Built with Java 21, Spring Boot 4, PostgreSQL, React, an MQTT fleet simulator and Stripe test mode; I was DevOps Master. | `Java` `Spring Boot` `React` `PostgreSQL` `MQTT` |
 | [HoopStats](https://github.com/afonsosantos11/hoopstats) | Personal, local-first basketball stats app: upload game footage and get per-player and team stats from confirmed events, with tracking, automatic event detectors, a review queue, shot charts and a browser UI. | `Python` `FastAPI` `SQLite` `YOLO` `OpenCV` |
 
