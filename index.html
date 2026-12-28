@@ -51,7 +51,7 @@
   </script>
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body id="top">
   <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
 
   <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true">
@@ -88,7 +88,7 @@
         <a href="#contact" data-i18n="navContact">Contact</a>
       </nav>
       <div class="header-tools">
-        <a class="header-cv" href="main.pdf">CV</a>
+        <a class="header-cv" href="main.pdf" download="Afonso-Santos-CV.pdf" aria-label="Download CV (English)" data-i18n-aria="cvAria"><span>CV</span><span class="cv-lang">(EN)</span></a>
         <div class="lang-switch" role="group" aria-label="Language" data-i18n-aria="languageLabel">
           <button type="button" data-set-lang="en" aria-pressed="true" lang="en">EN</button>
           <button type="button" data-set-lang="pt" aria-pressed="false" lang="pt">PT</button>
@@ -98,7 +98,7 @@
   </header>
 
   <main id="main">
-    <section class="hero" id="top">
+    <section class="hero">
       <div class="wrap">
         <p class="hero-role" data-i18n="heroRole">Software engineering student at the University of Aveiro</p>
         <h1><span>Afonso</span> <span>Santos</span></h1>
@@ -107,18 +107,21 @@
             <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>
             Aveiro, Portugal
           </span>
+          <span class="meta-item meta-item--status" data-i18n="heroAvailability">Open to software engineering opportunities</span>
         </p>
         <div class="hero-actions">
-          <a class="btn btn-dark" href="main.pdf">
+          <a class="btn btn-dark" href="main.pdf" download="Afonso-Santos-CV.pdf">
             <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>
-            <span data-i18n="downloadCv">Download CV</span>
+            <span data-i18n="downloadCv">Download CV (EN)</span>
           </a>
-          <a class="icon-btn" href="mailto:afonso.sardo@ua.pt" aria-label="Email Afonso Santos" data-i18n-aria="emailAria">
-            <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
-          </a>
-          <a class="icon-btn" href="https://github.com/afonsosantos11" target="_blank" rel="noopener" aria-label="GitHub profile (opens in a new tab)" data-i18n-aria="githubAria">
-            <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
-          </a>
+          <div class="icon-cluster">
+            <a class="icon-btn" href="mailto:afonso.sardo@ua.pt" aria-label="Email Afonso Santos" data-i18n-aria="emailAria">
+              <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
+            </a>
+            <a class="icon-btn" href="https://github.com/afonsosantos11" aria-label="GitHub profile" data-i18n-aria="githubAria">
+              <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
+            </a>
+          </div>
         </div>
       </div>
     </section>
@@ -129,7 +132,7 @@
           <h2 data-i18n="aboutLabel">About</h2>
         </div>
         <p class="statement" data-statement>
-          I'm a <strong>Software Engineering</strong> student at the University of Aveiro with a broad interest in software development. I'm learning about full-stack development and software engineering through coursework and projects. I'm looking for opportunities to contribute to real products and grow as a software engineer.
+          I build software across web applications, APIs, databases, and systems — through coursework and team projects. I'm especially interested in <strong>full-stack development</strong> and I'm looking for opportunities to contribute to real products and grow as a software engineer.
         </p>
       </div>
     </section>
@@ -138,32 +141,38 @@
       <div class="wrap">
         <div class="section-head">
           <h2 data-i18n="selectedWork">Selected work</h2>
-          <p data-i18n="selectedWorkSub">A few projects from coursework and team builds.</p>
+          <p data-i18n="selectedWorkSub">A few projects from coursework and team&nbsp;builds.</p>
         </div>
 
         <div class="project-list">
           <article class="project-card project-card--featured">
             <div class="featured-media">
-              <a href="https://github.com/PEI-aLinha/alinha" target="_blank" rel="noopener" tabindex="-1">
+              <a href="https://github.com/PEI-aLinha/alinha" tabindex="-1">
                 <img src="assets/alinha.webp" alt="aLinha AI assistant page for Rui: a greeting and suggestion cards to ask about next actions, assessment status, registering an asset, NIS2 and drafting a policy." width="1600" height="1000" loading="lazy" data-i18n-alt="altLinha">
               </a>
             </div>
             <div class="featured-body">
               <h3>
-                <a href="https://github.com/PEI-aLinha/alinha" target="_blank" rel="noopener">
+                <a href="https://github.com/PEI-aLinha/alinha">
                   aLinha
                 </a>
               </h3>
               <p class="project-role" data-i18n="roleLinha">My work: owned the Assessment plugin and built compliance rules and the AI legal assistant.</p>
+              <ul class="tech" aria-label="Technologies" data-i18n-aria="techAria">
+                <li>Kotlin</li>
+                <li>Spring Boot</li>
+                <li>React</li>
+                <li>Docker</li>
+              </ul>
               <p data-i18n="descLinha">CISO-as-a-Service for Portuguese SMEs, covering NIS2, GDPR and the AI Act. Plugin-based platform with a Kotlin/Spring Boot core, React/TypeScript shell, BFF, Python AI service and Docker deployment.</p>
               <div class="card-foot">
                 <span class="card-links">
-                  <a class="card-link" href="https://pei-alinha.github.io/" target="_blank" rel="noopener">
-                    <span data-i18n="viewMicrosite">Microsite</span>
+                  <a class="card-link" href="https://pei-alinha.github.io/">
+                    <span data-i18n="viewMicrosite">Microsite</span><span class="sr-only"> aLinha</span>
                     <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
                   </a>
-                  <a class="card-link" href="https://github.com/PEI-aLinha/alinha" target="_blank" rel="noopener">
-                    <span data-i18n="viewGithub">View on GitHub</span>
+                  <a class="card-link" href="https://github.com/PEI-aLinha/alinha">
+                    <span data-i18n="viewGithub">View on GitHub</span><span class="sr-only"> aLinha</span>
                     <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
                   </a>
                 </span>
@@ -173,22 +182,28 @@
 
           <article class="project-card project-card--featured">
             <div class="featured-media">
-              <a href="https://github.com/OmniCampus/OmniCampus" target="_blank" rel="noopener" tabindex="-1">
+              <a href="https://github.com/OmniCampus/OmniCampus" tabindex="-1">
                 <img src="assets/omnicampus.webp" alt="OmniCampus bike map on desktop and mobile: campus terminals with free bikes and docks, battery levels on the phone view." width="1600" height="854" loading="lazy" data-i18n-alt="altOmni">
               </a>
             </div>
             <div class="featured-body">
               <h3>
-                <a href="https://github.com/OmniCampus/OmniCampus" target="_blank" rel="noopener">
+                <a href="https://github.com/OmniCampus/OmniCampus">
                   OmniCampus
                 </a>
               </h3>
               <p class="project-role" data-i18n="roleOmni">My work: DevOps Master for the team — CI, deployment and observability.</p>
+              <ul class="tech" aria-label="Technologies" data-i18n-aria="techAria">
+                <li>Java</li>
+                <li>Spring Boot</li>
+                <li>PostgreSQL</li>
+                <li>React</li>
+              </ul>
               <p data-i18n="descOmni">Campus e-bike service for a university: short reservations between terminals and rental plans with waiting-list priorities, penalties and fleet telemetry. Built with Java 21, Spring Boot 4, PostgreSQL 16, React 18, an MQTT fleet simulator and Stripe test payments.</p>
               <div class="card-foot">
                 <span class="card-links">
-                  <a class="card-link" href="https://github.com/OmniCampus/OmniCampus" target="_blank" rel="noopener">
-                    <span data-i18n="viewGithub">View on GitHub</span>
+                  <a class="card-link" href="https://github.com/OmniCampus/OmniCampus">
+                    <span data-i18n="viewGithub">View on GitHub</span><span class="sr-only"> OmniCampus</span>
                     <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
                   </a>
                 </span>
@@ -198,28 +213,92 @@
 
           <article class="project-card project-card--featured">
             <div class="featured-media">
-              <a href="https://github.com/afonsosantos11/hoopstats" target="_blank" rel="noopener" tabindex="-1">
+              <a href="https://github.com/afonsosantos11/hoopstats" tabindex="-1">
                 <img src="assets/hoopstats.webp" alt="HoopStats review screen: a basketball clip beside a confidence gauge, shot chart and confirm/scratch controls." width="1280" height="720" loading="lazy" data-i18n-alt="altHoop">
               </a>
             </div>
             <div class="featured-body">
               <h3>
-                <a href="https://github.com/afonsosantos11/hoopstats" target="_blank" rel="noopener">
+                <a href="https://github.com/afonsosantos11/hoopstats">
                   HoopStats
                 </a>
               </h3>
               <p class="project-role" data-i18n="roleHoop">Personal project: built the tracking pipeline, API, review flow and web UI.</p>
+              <ul class="tech" aria-label="Technologies" data-i18n-aria="techAria">
+                <li>Python</li>
+                <li>FastAPI</li>
+                <li>SQLite</li>
+                <li>OpenCV</li>
+              </ul>
               <p data-i18n="descHoop">Personal, local-first basketball stats app: upload game footage and get per-player and team stats from confirmed events. Assisted-auto pipeline with player tracking, event detectors, a review queue, shot charts and a plain HTML/CSS/JS web UI.</p>
               <div class="card-foot">
                 <span class="card-links">
-                  <a class="card-link" href="https://github.com/afonsosantos11/hoopstats" target="_blank" rel="noopener">
-                    <span data-i18n="viewGithub">View on GitHub</span>
+                  <a class="card-link" href="https://github.com/afonsosantos11/hoopstats">
+                    <span data-i18n="viewGithub">View on GitHub</span><span class="sr-only"> HoopStats</span>
                     <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
                   </a>
                 </span>
               </div>
             </div>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="other">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 data-i18n="otherProjects">Other projects</h2>
+          <p data-i18n="otherProjectsSub">Earlier academic and team projects.</p>
+        </div>
+
+        <div class="project-grid project-grid--other">
+          <article class="project-card">
+            <h3>Concurrent HTTP Server</h3>
+            <ul class="tech" aria-label="Technologies" data-i18n-aria="techAria">
+              <li>C</li>
+              <li>POSIX</li>
+              <li>Sockets</li>
+            </ul>
+            <p data-i18n="descHttp">HTTP/1.1 server built from scratch with master-worker processes, thread pools, shared-memory statistics, a multithreaded LRU cache, and thread-safe logging. Includes functional, concurrency, and stress test scripts.</p>
+          </article>
+
+          <article class="project-card">
+            <h3>Async Priority Reverse Proxy</h3>
+            <ul class="tech" aria-label="Technologies" data-i18n-aria="techAria">
+              <li>Python</li>
+              <li>FastAPI</li>
+              <li>Docker</li>
+            </ul>
+            <p data-i18n="descProxy">Asynchronous reverse proxy with priority-based request scheduling, backend pool selection, TTL response caching, health checks, live WebSocket monitoring, and a TCP binary interface.</p>
+          </article>
+
+          <article class="project-card">
+            <h3>SmartParking</h3>
+            <ul class="tech" aria-label="Technologies" data-i18n-aria="techAria">
+              <li>Java</li>
+              <li>Spring Boot</li>
+              <li>PostgreSQL</li>
+              <li>RabbitMQ</li>
+            </ul>
+            <p data-i18n="descParking">Parking management platform with Keycloak authentication, role-based access, RabbitMQ sensor ingestion, OpenAPI documentation, and automatic seeding of users, parks, sensors, and history into TimescaleDB.</p>
+          </article>
+
+          <article class="project-card">
+            <h3>Festival Manager</h3>
+            <ul class="tech" aria-label="Technologies" data-i18n-aria="techAria">
+              <li>SQL</li>
+            </ul>
+            <p data-i18n="descFestival">Relational database for music festivals and competitions, covering schema design, keys, constraints, triggers, stored procedures, and user-defined functions.</p>
+          </article>
+        </div>
+
+        <div class="other-cta">
+          <p data-i18n="otherNote">Private repositories — happy to walk through the architecture and the parts I wrote.</p>
+          <a class="card-link" href="mailto:afonso.sardo@ua.pt?subject=Project%20walkthrough%20request">
+            <span data-i18n="walkthrough">Request a walkthrough</span>
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </a>
         </div>
       </div>
     </section>
@@ -232,7 +311,7 @@
         <div class="edu-card exp-card">
           <div class="exp-main">
             <h3 data-i18n="expRole">DevOps Intern</h3>
-            <p class="edu-school" data-i18n="expCompany">Altice Labs · DevOps team</p>
+            <p class="edu-school" data-i18n="expCompany">Altice Labs · DevOps team · Aveiro,&nbsp;Portugal</p>
             <p class="exp-desc" data-i18n="expDesc">Replaced the sudo rules of a product Linux user with polkit rules to make permissions more restrictive and improve security.</p>
             <ul class="tech exp-tags" aria-label="Technologies" data-i18n-aria="techAria">
               <li>Linux</li>
@@ -278,61 +357,6 @@
       </div>
     </section>
 
-    <section class="section" id="other">
-      <div class="wrap">
-        <div class="section-head">
-          <h2 data-i18n="otherProjects">Other projects</h2>
-          <p data-i18n="otherProjectsSub">More coursework and team builds.</p>
-        </div>
-
-        <div class="project-grid project-grid--other">
-          <article class="project-card">
-            <h3>Concurrent HTTP Server</h3>
-            <p data-i18n="descHttp">HTTP/1.1 server built from scratch with master-worker processes, thread pools, shared-memory statistics, a multithreaded LRU cache, and thread-safe logging. Includes functional, concurrency, and stress test scripts.</p>
-            <div class="card-foot">
-              <a class="card-link" href="#contact">
-                <span data-i18n="walkthrough">Walkthrough on request</span>
-                <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg>
-              </a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <h3>Async Priority Reverse Proxy</h3>
-            <p data-i18n="descProxy">Asynchronous reverse proxy with priority-based request scheduling, backend pool selection, TTL response caching, health checks, live WebSocket monitoring, and a TCP binary interface.</p>
-            <div class="card-foot">
-              <a class="card-link" href="#contact">
-                <span data-i18n="walkthrough">Walkthrough on request</span>
-                <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg>
-              </a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <h3>SmartParking</h3>
-            <p data-i18n="descParking">Parking management platform with Keycloak authentication, role-based access, RabbitMQ sensor ingestion, OpenAPI documentation, and automatic seeding of users, parks, sensors, and history into TimescaleDB.</p>
-            <div class="card-foot">
-              <a class="card-link" href="#contact">
-                <span data-i18n="walkthrough">Walkthrough on request</span>
-                <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg>
-              </a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <h3>Festival Manager</h3>
-            <p data-i18n="descFestival">Relational database for music festivals and competitions, covering schema design, keys, constraints, triggers, stored procedures, and user-defined functions.</p>
-            <div class="card-foot">
-              <a class="card-link" href="#contact">
-                <span data-i18n="walkthrough">Walkthrough on request</span>
-                <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg>
-              </a>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
     <section class="contact" id="contact">
       <div class="wrap">
         <div class="contact-panel">
@@ -340,11 +364,11 @@
           <p class="contact-lede" data-i18n="contactLede">I'm open to opportunities in software engineering and happy to talk about my work or answer any questions.</p>
           <a class="contact-email" href="mailto:afonso.sardo@ua.pt">afonso.sardo@ua.pt</a>
           <div class="contact-actions">
-            <a class="btn btn-dark" href="main.pdf">
+            <a class="btn btn-dark" href="main.pdf" download="Afonso-Santos-CV.pdf">
               <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>
-              <span data-i18n="downloadCv">Download CV</span>
+              <span data-i18n="downloadCv">Download CV (EN)</span>
             </a>
-            <a class="icon-btn" href="https://github.com/afonsosantos11" target="_blank" rel="noopener" aria-label="GitHub profile (opens in a new tab)" data-i18n-aria="githubAria">
+            <a class="icon-btn" href="https://github.com/afonsosantos11" aria-label="GitHub profile" data-i18n-aria="githubAria">
               <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
             </a>
           </div>
@@ -356,7 +380,10 @@
   <footer class="site-footer">
     <div class="wrap footer-inner">
       <p>© 2026 Afonso Santos</p>
-      <p>Aveiro, Portugal</p>
+      <div class="footer-meta">
+        <p>Aveiro, Portugal</p>
+        <p><a class="footer-top" href="#top" data-i18n="backToTop">Back to top</a></p>
+      </div>
     </div>
   </footer>
 

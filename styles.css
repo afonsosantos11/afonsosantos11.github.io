@@ -18,6 +18,7 @@
   --faint: #706d64;
   --line: #e6e3dc;
   --line-strong: #cfcbc1;
+  --control-line: #8f897c;
   --accent: #b4461e;
   --display: "Archivo", "Helvetica Neue", Arial, sans-serif;
   --max: 1120px;
@@ -94,6 +95,18 @@ a {
   overflow: hidden;
 }
 
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
 .icon {
   width: 18px;
   height: 18px;
@@ -144,6 +157,9 @@ main[id] {
 }
 
 .brand {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   margin-right: auto;
   color: var(--ink);
   font-size: 1.08rem;
@@ -160,6 +176,11 @@ main[id] {
 }
 
 .site-nav a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
   padding: 6px 0;
   color: var(--muted);
   font-size: 0.94rem;
@@ -182,8 +203,13 @@ main[id] {
 }
 
 .header-cv {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.28em;
+  min-height: 44px;
   padding: 8px 15px;
-  border: 1px solid var(--line-strong);
+  border: 1px solid var(--control-line);
   border-radius: 999px;
   color: var(--ink);
   font-size: 0.9rem;
@@ -209,15 +235,15 @@ main[id] {
   align-items: center;
   gap: 2px;
   padding: 2px;
-  border: 1px solid var(--line-strong);
+  border: 1px solid var(--control-line);
   border-radius: 999px;
 }
 
 .lang-switch button {
   position: relative;
   appearance: none;
-  min-width: 40px;
-  min-height: 36px;
+  min-width: 44px;
+  min-height: 44px;
   padding: 0 9px;
   border: 0;
   border-radius: 999px;
@@ -230,12 +256,6 @@ main[id] {
   letter-spacing: 0.02em;
   cursor: pointer;
   transition: background-color 0.2s ease, color 0.2s ease;
-}
-
-.lang-switch button::before {
-  content: "";
-  position: absolute;
-  inset: -4px 0;
 }
 
 .lang-switch button:hover {
@@ -299,6 +319,11 @@ main[id] {
   color: var(--faint);
 }
 
+.meta-item--status {
+  color: var(--ink);
+  font-weight: 500;
+}
+
 .hero-actions,
 .contact-actions {
   display: flex;
@@ -337,13 +362,19 @@ main[id] {
   transform: translateY(-1px);
 }
 
+.icon-cluster {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
 .icon-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   width: 48px;
   height: 48px;
-  border: 1px solid var(--line-strong);
+  border: 1px solid var(--control-line);
   border-radius: 50%;
   color: var(--ink);
   text-decoration: none;
@@ -384,11 +415,11 @@ main[id] {
 }
 
 .statement .sw {
-  transition: color 0.16s ease;
+  transition: color 0.3s var(--ease);
 }
 
 .statement.is-animated .sw {
-  color: #8a8882;
+  color: var(--faint);
   color: color-mix(in oklab, var(--ink) 60%, var(--bg));
 }
 
@@ -507,9 +538,16 @@ main[id] {
 }
 
 .project-card h3 a {
+  display: inline-block;
+  margin-block: -9px;
+  padding-block: 9px;
   color: inherit;
   text-decoration: none;
   transition: color 0.2s ease;
+}
+
+.project-card .tech {
+  margin-bottom: 14px;
 }
 
 .project-card h3 a:hover {
@@ -605,6 +643,21 @@ main[id] {
   font-size: 0.98rem;
 }
 
+.other-cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 18px;
+  margin-top: 8px;
+}
+
+.other-cta p {
+  color: var(--muted);
+  font-size: 0.98rem;
+  line-height: 1.6;
+  text-wrap: pretty;
+}
+
 /* ---------- Experience ---------- */
 .edu-card.exp-card {
   align-items: flex-start;
@@ -692,12 +745,15 @@ main[id] {
 }
 
 .contact-email {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
   margin-bottom: 34px;
   padding-bottom: 2px;
   border-bottom: 2px solid transparent;
   color: var(--ink);
-  font-size: clamp(1.35rem, 4.8vw, 4rem);
+  font-size: clamp(1.6rem, 8.5vw, 4rem);
   font-weight: 630;
   line-height: 1.2;
   letter-spacing: -0.035em;
@@ -727,6 +783,26 @@ main[id] {
   flex-wrap: wrap;
   justify-content: space-between;
   gap: 8px 20px;
+}
+
+.footer-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 20px;
+}
+
+.footer-top {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--muted);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.footer-top:hover {
+  color: var(--ink);
 }
 
 /* ---------- Responsive ---------- */
@@ -796,7 +872,7 @@ main[id] {
 
 @media (max-width: 360px) {
   .header-inner {
-    column-gap: 8px;
+    column-gap: 4px;
   }
 
   .brand {
@@ -808,7 +884,11 @@ main[id] {
   }
 
   .header-tools {
-    gap: 6px;
+    gap: 4px;
+  }
+
+  .cv-lang {
+    display: none;
   }
 }
 

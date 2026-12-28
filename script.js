@@ -12,21 +12,25 @@ const translations = {
     navEducation: "Education",
     navContact: "Contact",
     heroRole: "Software engineering student at the University of Aveiro",
-    downloadCv: "Download CV",
+    heroAvailability: "Open to software engineering opportunities",
+    downloadCv: "Download CV (EN)",
+    cvAria: "Download CV (English)",
     emailAria: "Email Afonso Santos",
-    githubAria: "GitHub profile (opens in a new tab)",
+    githubAria: "GitHub profile",
     aboutLabel: "About",
-    aboutHtml: `I'm a <strong>Software Engineering</strong> student at the University of Aveiro with a broad interest in software development. I'm learning about full-stack development and software engineering through coursework and projects. I'm looking for opportunities to contribute to real products and grow as a software engineer.`,
+    aboutHtml: `I build software across web applications, APIs, databases, and systems — through coursework and team projects. I'm especially interested in <strong>full-stack development</strong> and I'm looking for opportunities to contribute to real products and grow as a software engineer.`,
     expRole: "DevOps Intern",
-    expCompany: "Altice Labs · DevOps team",
+    expCompany: "Altice Labs · DevOps team · Aveiro,\u00a0Portugal",
     expDesc:
       "Replaced the sudo rules of a product Linux user with polkit rules to make permissions more restrictive and improve security.",
     expType: "On-site",
     expDate: "Aug 2026",
     selectedWork: "Selected work",
-    selectedWorkSub: "A few projects from coursework and team builds.",
+    selectedWorkSub: "A few projects from coursework and team\u00a0builds.",
     otherProjects: "Other projects",
-    otherProjectsSub: "More coursework and team builds.",
+    otherProjectsSub: "Earlier academic and team projects.",
+    otherNote:
+      "Private repositories — happy to walk through the architecture and the parts I wrote.",
     techAria: "Technologies",
     roleLinha: "My work: owned the Assessment plugin and built compliance rules and the AI legal assistant.",
     descLinha:
@@ -53,7 +57,8 @@ const translations = {
       "Relational database for music festivals and competitions, covering schema design, keys, constraints, triggers, stored procedures, and user-defined functions.",
     viewGithub: "View on GitHub",
     viewMicrosite: "Microsite",
-    walkthrough: "Walkthrough on request",
+    walkthrough: "Request a walkthrough",
+    backToTop: "Back to top",
     tagDatabase: "Database design",
     degree: "Bachelor's in Software Engineering",
     school: "University of Aveiro",
@@ -78,13 +83,15 @@ const translations = {
     navEducation: "Formação",
     navContact: "Contacto",
     heroRole: "Estudante de Engenharia Informática na Universidade de Aveiro",
-    downloadCv: "Descarregar CV",
+    heroAvailability: "Disponível para oportunidades em engenharia informática",
+    downloadCv: "Descarregar CV (EN)",
+    cvAria: "Descarregar CV (em inglês)",
     emailAria: "Enviar email a Afonso Santos",
-    githubAria: "Perfil de GitHub (abre num novo separador)",
+    githubAria: "Perfil de GitHub",
     aboutLabel: "Sobre",
-    aboutHtml: `Sou estudante de <strong>Engenharia Informática</strong> na Universidade de Aveiro, com um interesse abrangente pelo desenvolvimento de software. Estou a aprender desenvolvimento full-stack e engenharia de software através de unidades curriculares e projetos. Procuro oportunidades para contribuir para produtos reais e crescer como engenheiro informático.`,
+    aboutHtml: `Construo software em aplicações web, APIs, bases de dados e sistemas — através de unidades curriculares e projetos de equipa. Tenho especial interesse em <strong>desenvolvimento full-stack</strong> e procuro oportunidades para contribuir para produtos reais e crescer como engenheiro informático.`,
     expRole: "Estagiário de DevOps",
-    expCompany: "Altice Labs · equipa de DevOps",
+    expCompany: "Altice Labs · equipa de DevOps · Aveiro,\u00a0Portugal",
     expDesc:
       "Substituí as regras de sudo de um utilizador Linux do produto por regras de polkit, tornando as permissões mais restritivas e melhorando a segurança.",
     expType: "Presencial",
@@ -92,7 +99,9 @@ const translations = {
     selectedWork: "Projetos selecionados",
     selectedWorkSub: "Alguns projetos de unidades curriculares e trabalhos de grupo.",
     otherProjects: "Outros projetos",
-    otherProjectsSub: "Mais trabalhos de unidades curriculares e de grupo.",
+    otherProjectsSub: "Projetos académicos e de equipa anteriores.",
+    otherNote:
+      "Repositórios privados — disponível para explicar a arquitetura e as partes que escrevi.",
     techAria: "Tecnologias",
     roleLinha:
       "O meu trabalho: responsável pelo plugin de Avaliação; construí as regras de conformidade e o assistente jurídico de IA.",
@@ -104,24 +113,25 @@ const translations = {
     roleHoop:
       "Projeto pessoal: construí o pipeline de análise, a API, o fluxo de revisão e a interface web.",
     descHoop:
-      "Aplicação pessoal e local-first para estatísticas de basquetebol: carrega vídeos de jogos e obtém estatísticas por jogador e de equipa a partir de eventos confirmados. Pipeline assisted-auto com tracking de jogadores, detetores de eventos, fila de revisão, shot charts e uma interface web simples em HTML/CSS/JS.",
+      "Aplicação pessoal e local-first (dados no dispositivo) para estatísticas de basquetebol: carrega vídeos de jogos e obtém estatísticas por jogador e de equipa a partir de eventos confirmados. Pipeline semiautomático com rastreio de jogadores, detetores de eventos, fila de revisão, mapas de lançamento e uma interface web simples em HTML/CSS/JS.",
     altHoop:
-      "Ecrã de revisão do HoopStats: um clipe de basquetebol ao lado de uma barra de confiança, shot chart e botões de confirmar/descartar.",
+      "Ecrã de revisão do HoopStats: um clipe de basquetebol ao lado de uma barra de confiança, mapa de lançamentos e botões de confirmar/descartar.",
     altLinha:
       "Página do assistente de IA do aLinha para o Rui: saudação e cartões de sugestão para perguntar sobre próximas ações, estado da avaliação, registar um ativo, NIS2 e redigir uma política.",
     altOmni:
       "Mapa de bicicletas do OmniCampus no desktop e no telemóvel: terminais do campus com bicicletas e docas livres e níveis de bateria na vista do telemóvel.",
     descHttp:
-      "Servidor HTTP/1.1 construído de raiz com processos master-worker, thread pools, estatísticas em memória partilhada, uma cache LRU multithread e logging thread-safe. Inclui scripts de testes funcionais, de concorrência e de stress.",
+      "Servidor HTTP/1.1 construído de raiz com processos master-worker, thread pools, estatísticas em memória partilhada, uma cache LRU multithread e registo seguro entre threads. Inclui scripts de testes funcionais, de concorrência e de stress.",
     descProxy:
-      "Proxy reverso assíncrono com agendamento de pedidos por prioridade, seleção do pool de backends, cache de respostas com TTL, health checks, monitorização em tempo real por WebSocket e uma interface binária TCP.",
+      "Proxy reverso assíncrono com agendamento de pedidos por prioridade, seleção do pool de backends, cache de respostas com TTL, verificações de estado, monitorização em tempo real por WebSocket e uma interface binária TCP.",
     descParking:
-      "Plataforma de gestão de estacionamento com autenticação Keycloak, acesso por perfis, ingestão de dados de sensores via RabbitMQ, documentação OpenAPI e seeding automático de utilizadores, parques, sensores e histórico em TimescaleDB.",
+      "Plataforma de gestão de estacionamento com autenticação Keycloak, acesso por perfis, ingestão de dados de sensores via RabbitMQ, documentação OpenAPI e povoamento automático de utilizadores, parques, sensores e histórico em TimescaleDB.",
     descFestival:
       "Base de dados relacional para festivais e competições musicais, cobrindo desenho de esquema, chaves, restrições, triggers, procedimentos armazenados e funções definidas pelo utilizador.",
     viewGithub: "Ver no GitHub",
     viewMicrosite: "Microsite",
-    walkthrough: "Explicação a pedido",
+    walkthrough: "Pedir uma explicação",
+    backToTop: "Voltar ao topo",
     tagDatabase: "Design de bases de dados",
     degree: "Licenciatura em Engenharia Informática",
     school: "Universidade de Aveiro",
@@ -147,38 +157,39 @@ const metaDescription = document.querySelector('meta[name="description"]');
 
 let currentLang = "en";
 let words = [];
-let frame = 0;
+let statementObserver = null;
 
-const updateStatement = () => {
-  frame = 0;
+const revealStatement = () => {
+  words.forEach((word) => word.classList.add("is-on"));
+};
+
+const observeStatement = () => {
   if (!statement || !words.length) return;
-  const rect = statement.getBoundingClientRect();
-  const viewport = window.innerHeight;
-  const start = viewport * 0.85;
-  const end = viewport * 0.45;
-  const progress = Math.min(
-    1,
-    Math.max(0, (start - rect.top) / Math.max(1, start - end + rect.height))
+  if (statementObserver) statementObserver.disconnect();
+  if (!("IntersectionObserver" in window)) {
+    revealStatement();
+    return;
+  }
+  statementObserver = new IntersectionObserver(
+    (entries) => {
+      if (entries.some((entry) => entry.isIntersecting)) {
+        revealStatement();
+        statementObserver?.disconnect();
+      }
+    },
+    { threshold: 0.35 }
   );
-  const atBottom =
-    viewport + window.scrollY >= document.documentElement.scrollHeight - 2;
-  const lit = atBottom ? words.length : Math.round(progress * words.length);
-  words.forEach((word, index) => word.classList.toggle("is-on", index < lit));
+  statementObserver.observe(statement);
 };
-
-const onStatementScroll = () => {
-  if (!frame) frame = requestAnimationFrame(updateStatement);
-};
-
-if (statement && !reduceMotion) {
-  window.addEventListener("scroll", onStatementScroll, { passive: true });
-  window.addEventListener("resize", onStatementScroll);
-}
 
 const renderStatement = (lang) => {
   if (!statement) return;
 
   statement.classList.remove("is-animated");
+  if (statementObserver) {
+    statementObserver.disconnect();
+    statementObserver = null;
+  }
   statement.innerHTML = translations[lang].aboutHtml;
   words = [];
 
@@ -206,7 +217,7 @@ const renderStatement = (lang) => {
   [...statement.childNodes].forEach((node) => wrap(node, false));
   if (!words.length) return;
   statement.classList.add("is-animated");
-  updateStatement();
+  observeStatement();
 };
 
 const siteNav = document.querySelector(".site-nav");
@@ -226,9 +237,9 @@ const revealNavLink = (link) => {
 const navSections = [
   ["about", "#about"],
   ["work", "#work"],
+  ["other", "#work"],
   ["experience", "#experience"],
   ["education", "#education"],
-  ["other", "#work"],
   ["contact", "#contact"],
 ]
   .map(([id, href]) => ({ section: document.getElementById(id), href }))
