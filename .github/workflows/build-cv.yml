@@ -1,0 +1,43 @@
+name: Build CV PDF
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - main.tex
+      - Dockerfile
+      - .github/workflows/build-cv.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-cv-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Build main.pdf
+        run: |
+          docker build -t portfolio-cv .
+          docker run --rm -v "$PWD":/work portfolio-cv
+
+      - name: Commit updated main.pdf
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add main.pdf
+          if git diff --cached --quiet; then
+            echo "main.pdf is unchanged"
+            exit 0
+          fi
+          git commit -m "Update CV PDF"
+          git pull --rebase origin main
+          git push

@@ -14,10 +14,13 @@ Then open <http://localhost:8000>.
 
 ## Refresh the CV PDF
 
-Requires Nix (`shell.nix` provides TeX Live).
+`main.pdf` is built from `main.tex`. GitHub Actions rebuilds and commits it automatically when `main.tex` changes. To run the workflow manually, use **Actions → Build CV PDF → Run workflow**.
+
+To build locally with Docker:
 
 ```sh
-nix-shell --run "pdflatex main.tex && pdflatex main.tex"
+docker build -t portfolio-cv .
+docker run --rm -v "$PWD":/work portfolio-cv
 ```
 
-This rebuilds `main.pdf` from `main.tex`. Run `pdflatex` twice to refresh the PDF outlines.
+This updates `main.pdf` in the repository.
