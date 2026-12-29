@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Afonso Santos - Software Engineering</title>
-  <meta name="description" content="Afonso Santos is a software engineering student at the University of Aveiro interested in software development, web applications, APIs, databases, and systems. Looking for opportunities in software engineering.">
+  <meta name="description" content="Afonso Santos is a software engineering student at the University of Aveiro interested in backend and platform engineering, web applications, APIs, databases, and systems. Graduating Jun 2027; open to software engineering internships and junior roles.">
   <meta name="author" content="Afonso Santos">
   <link rel="canonical" href="https://afonsosantos11.github.io/">
   <meta name="color-scheme" content="light">
@@ -12,7 +12,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Afonso Santos">
   <meta property="og:title" content="Afonso Santos - Software Engineering">
-  <meta property="og:description" content="Software engineering student at the University of Aveiro with an interest in software development, web applications, APIs, databases, and systems.">
+  <meta property="og:description" content="Software engineering student at the University of Aveiro with an interest in backend and platform engineering, web applications, APIs, databases, and systems.">
   <meta property="og:url" content="https://afonsosantos11.github.io/">
   <meta property="og:image" content="https://afonsosantos11.github.io/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -20,7 +20,7 @@
   <meta property="og:image:alt" content="Afonso Santos - Software Engineering student at the University of Aveiro">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Afonso Santos - Software Engineering">
-  <meta name="twitter:description" content="Software engineering student at the University of Aveiro with an interest in software development, web applications, APIs, databases, and systems.">
+  <meta name="twitter:description" content="Software engineering student at the University of Aveiro with an interest in backend and platform engineering, web applications, APIs, databases, and systems.">
   <meta name="twitter:image" content="https://afonsosantos11.github.io/og-image.png">
   <meta name="twitter:image:alt" content="Afonso Santos - Software Engineering student at the University of Aveiro">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -53,6 +53,7 @@
 </head>
 <body id="top">
   <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+  <p class="sr-only" id="lang-status" role="status" aria-live="polite"></p>
 
   <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true">
     <symbol id="i-download" viewBox="0 0 24 24">
@@ -81,7 +82,7 @@
     <div class="wrap header-inner">
       <a class="brand" href="#top">Afonso Santos</a>
       <div class="header-tools">
-        <a class="header-cv" href="main.pdf" download="Afonso-Santos-CV.pdf"><span>CV</span><span class="cv-lang">(EN)</span></a>
+        <a class="header-cv" href="main.pdf" download="Afonso-Santos-CV.pdf" title="PDF"><span>CV</span><span class="cv-lang">(PDF)</span></a>
         <div class="lang-switch" role="group" aria-label="Language" data-i18n-aria="languageLabel">
           <button type="button" data-set-lang="en" aria-pressed="true" lang="en">EN</button>
           <button type="button" data-set-lang="pt" aria-pressed="false" lang="pt">PT</button>
@@ -107,16 +108,16 @@
             <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>
             Aveiro, Portugal
           </span>
-          <span class="meta-item meta-item--status" data-i18n="heroAvailability">Open to software engineering opportunities with a full‑stack focus</span>
         </p>
         <div class="hero-actions">
-          <a class="btn btn-dark" href="main.pdf" download="Afonso-Santos-CV.pdf">
+          <a class="btn btn-dark" href="main.pdf" download="Afonso-Santos-CV.pdf" title="PDF">
             <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>
-            <span data-i18n="downloadCv">Download CV (EN)</span>
+            <span data-i18n="downloadCv">Download CV (PDF)</span>
           </a>
           <div class="icon-cluster">
-            <a class="icon-btn" href="mailto:afonso.sardo@ua.pt" aria-label="Email Afonso Santos" data-i18n-aria="emailAria">
+            <a class="btn btn-outline" href="mailto:afonso.sardo@ua.pt">
               <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
+              <span data-i18n="heroEmail">Email</span>
             </a>
             <a class="icon-btn" href="https://github.com/afonsosantos11" aria-label="GitHub profile" data-i18n-aria="githubAria">
               <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
@@ -132,7 +133,7 @@
           <h2 data-i18n="aboutLabel">About</h2>
         </div>
         <p class="statement" data-statement>
-          I build software across web applications, APIs, databases, and systems through coursework and team projects. I'm especially interested in <strong>full‑stack development</strong> and in turning ideas into reliable, working products.
+          I build software across web applications, APIs, databases, and systems through coursework and team projects. I'm especially interested in <strong>backend and platform engineering</strong> and have full‑stack range from React interfaces to containerized deployment.
         </p>
       </div>
     </section>
@@ -141,7 +142,7 @@
       <div class="wrap">
         <div class="section-head">
           <h2 data-i18n="selectedWork">Selected work</h2>
-          <p data-i18n="selectedWorkSub">Selected projects from coursework, team builds and personal work.</p>
+          <p data-i18n="selectedWorkSub">Three builds from coursework, team projects and personal work.</p>
         </div>
 
         <div class="project-list">
@@ -161,8 +162,8 @@
                 <li>Python</li>
                 <li>Docker</li>
               </ul>
-              <p data-i18n="descLinha">Security-compliance platform for Portuguese SMEs, helping them meet European cybersecurity (NIS2), data-protection (GDPR) and AI (AI Act) rules. Plugin-based architecture with a Kotlin/Spring Boot core, React/TypeScript shell, backend-for-frontend (BFF), Python AI service and Docker deployment.</p>
-              <p class="project-role" data-i18n="roleLinha">My work: owned the Assessment plugin and built compliance rules and the AI legal assistant.</p>
+              <p data-i18n="descLinha">Security-compliance platform for Portuguese SMEs, helping them meet European cybersecurity (NIS2), data-protection (GDPR) and AI (AI Act) rules. A plugin-based architecture keeps compliance rules, assessments and the AI legal assistant independent of the shared application shell.</p>
+              <p class="project-role" data-i18n="roleLinha">Team project: owned the Assessment plugin and built compliance rules and the AI legal assistant.</p>
               <div class="card-foot">
                 <span class="card-links">
                   <a class="card-link" href="https://pei-alinha.github.io/">
@@ -195,8 +196,8 @@
                 <li>MQTT</li>
                 <li>Docker</li>
               </ul>
-              <p data-i18n="descOmni">Campus e-bike service for a university: short reservations between terminals and rental plans with waiting-list priorities, penalties and fleet telemetry. Built with Java 21, Spring Boot 4, PostgreSQL 16, React 18, an MQTT (device-messaging) fleet simulator, Stripe test payments and Docker deployment.</p>
-              <p class="project-role" data-i18n="roleOmni">My work: DevOps Master for the team, focused on CI, deployment and observability.</p>
+              <p data-i18n="descOmni">Campus e-bike service for a university: short reservations between terminals and rental plans with waiting-list priorities, penalties and fleet telemetry, plus a device-messaging fleet simulator, Stripe test payments and a containerized deployment.</p>
+              <p class="project-role" data-i18n="roleOmni">Team project, DevOps lead: built CI, deployment and observability for the full multi-service stack.</p>
               <div class="card-foot">
                 <span class="card-links">
                   <a class="card-link" href="https://github.com/OmniCampus/OmniCampus">
@@ -224,8 +225,7 @@
                 <li>OpenCV</li>
                 <li>YOLO</li>
               </ul>
-              <p data-i18n="descHoop">Personal, local-first basketball stats app: upload game footage and get per-player and team stats from confirmed events. A semi-automatic pipeline handles player tracking, event detection, a review queue, shot charts and a plain HTML/CSS/JS web UI.</p>
-              <p class="project-role" data-i18n="roleHoop">Personal project: built the tracking pipeline, API, review flow and web UI.</p>
+              <p data-i18n="descHoop">Personal, local-first basketball stats app: upload game footage and get per-player and team stats from confirmed events. A semi-automatic pipeline handles player tracking, event detection, a review queue and shot charts, with a review UI to confirm or discard each event.</p>
               <div class="card-foot">
                 <span class="card-links">
                   <a class="card-link" href="https://github.com/afonsosantos11/hoopstats">
@@ -236,6 +236,29 @@
               </div>
             </div>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 data-i18n="navExperience">Experience</h2>
+        </div>
+        <div class="edu-card exp-card">
+          <div class="exp-main">
+            <h3 data-i18n="expRole">Summer Internship</h3>
+            <p class="edu-school" data-i18n="expCompany">Altice Labs · DevOps team</p>
+            <p class="exp-desc" data-i18n="expDesc">Replaced the sudo rules of a product Linux user with polkit rules to make permissions more restrictive and improve security.</p>
+            <ul class="tech exp-tags" aria-label="Technologies" data-i18n-aria="techAria">
+              <li>Linux</li>
+              <li>Polkit</li>
+              <li>sudo</li>
+            </ul>
+          </div>
+          <div class="edu-meta">
+            <p data-i18n="expDate">Aug 2026 · 1 month</p>
+          </div>
         </div>
       </div>
     </section>
@@ -259,7 +282,7 @@
               <li>WebSockets</li>
               <li>Docker</li>
             </ul>
-            <p data-i18n="descProxy">Reverse proxy that routes requests by priority: selects backend pools, caches responses for a set time (TTL), checks backend health and exposes live WebSocket monitoring plus a TCP binary interface.</p>
+            <p data-i18n="descProxy">Reverse proxy that routes requests by priority: selects backend pools, caches responses for a set time (TTL), checks backend health and exposes live monitoring plus a TCP binary control interface.</p>
           </article>
 
           <article class="project-card">
@@ -275,7 +298,7 @@
               <li>RabbitMQ</li>
               <li>Docker</li>
             </ul>
-            <p data-i18n="descParking">Parking management platform with a React UI, Keycloak authentication, role-based access, RabbitMQ sensor ingestion, OpenAPI documentation, automatic seeding of users, parks, sensors and history into TimescaleDB, and Docker deployment.</p>
+            <p data-i18n="descParking">Parking management platform with role-based access, sensor ingestion, API documentation, automatic seeding of users, parks, sensors and history, and a containerized deployment.</p>
           </article>
 
           <article class="project-card">
@@ -290,7 +313,7 @@
               <li>Sockets</li>
               <li>Linux</li>
             </ul>
-            <p data-i18n="descHttp">Linux web server built from scratch in C: handles concurrent HTTP/1.1 requests with master-worker processes and thread pools, plus shared-memory statistics, a multithreaded LRU cache and thread-safe logging. Includes functional, concurrency and stress test scripts.</p>
+            <p data-i18n="descHttp">HTTP/1.1 server built from scratch: handles concurrent requests with master-worker processes and thread pools, a multithreaded LRU cache, shared-memory statistics and thread-safe logging. Includes functional, concurrency and stress test scripts.</p>
           </article>
 
           <article class="project-card">
@@ -304,29 +327,13 @@
             <p data-i18n="descFestival">Relational database for music festivals and competitions, covering schema design, keys, constraints, triggers, stored procedures, and user-defined functions.</p>
           </article>
         </div>
-      </div>
-    </section>
 
-    <section class="section" id="experience">
-      <div class="wrap">
-        <div class="section-head">
-          <h2 data-i18n="navExperience">Experience</h2>
-        </div>
-        <div class="edu-card exp-card">
-          <div class="exp-main">
-            <h3 data-i18n="expRole">DevOps Intern</h3>
-            <p class="edu-school" data-i18n="expCompany">Altice Labs · DevOps team</p>
-            <p class="exp-desc" data-i18n="expDesc">Replaced the sudo rules of a product Linux user with polkit rules to make permissions more restrictive and improve security.</p>
-            <ul class="tech exp-tags" aria-label="Technologies" data-i18n-aria="techAria">
-              <li>Linux</li>
-              <li>Polkit</li>
-              <li>sudo</li>
-            </ul>
-          </div>
-          <div class="edu-meta">
-            <p data-i18n="expDate">Aug 2026 · 1 month</p>
-          </div>
-        </div>
+        <p class="section-more">
+          <a class="card-link" href="https://github.com/afonsosantos11">
+            <span data-i18n="viewProfile">More on GitHub</span>
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </a>
+        </p>
       </div>
     </section>
 
@@ -362,12 +369,12 @@
       <div class="wrap">
         <div class="contact-panel">
           <h2 data-i18n="contactTitle">Let's talk.</h2>
-          <p class="contact-lede" data-i18n="contactLede">I'm open to opportunities in software engineering and happy to talk about my work or answer any questions.</p>
+          <p class="contact-lede" data-i18n="contactLede">I'm open to software engineering internships and junior roles from Jun 2027, and happy to talk about my work or answer any questions.</p>
           <a class="contact-email" href="mailto:afonso.sardo@ua.pt">afonso.sardo@ua.pt</a>
           <div class="contact-actions">
-            <a class="btn btn-dark" href="main.pdf" download="Afonso-Santos-CV.pdf">
+            <a class="btn btn-dark" href="main.pdf" download="Afonso-Santos-CV.pdf" title="PDF">
               <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>
-              <span data-i18n="downloadCv">Download CV (EN)</span>
+              <span data-i18n="downloadCv">Download CV (PDF)</span>
             </a>
             <a class="icon-btn" href="https://github.com/afonsosantos11" aria-label="GitHub profile" data-i18n-aria="githubAria">
               <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
@@ -393,7 +400,7 @@ const translations = {
   en: {
     title: "Afonso Santos - Software Engineering",
     metaDescription:
-      "Afonso Santos is a software engineering student at the University of Aveiro interested in software development, web applications, APIs, databases, and systems. Looking for opportunities in software engineering.",
+      "Afonso Santos is a software engineering student at the University of Aveiro interested in backend and platform engineering, web applications, APIs, databases, and systems. Graduating Jun 2027; open to software engineering internships and junior roles.",
     skip: "Skip to content",
     primaryNav: "Primary",
     languageLabel: "Language",
@@ -403,19 +410,19 @@ const translations = {
     navEducation: "Education",
     navContact: "Contact",
     heroRole: "Software engineering student at the University of Aveiro",
-    heroAvailability: "Open to software engineering opportunities with a full‑stack focus",
-    downloadCv: "Download CV (EN)",
+    downloadCv: "Download CV (PDF)",
+    heroEmail: "Email",
     emailAria: "Email Afonso Santos",
     githubAria: "GitHub profile",
     aboutLabel: "About",
-    aboutHtml: `I build software across web applications, APIs, databases, and systems through coursework and team projects. I'm especially interested in <strong>full‑stack development</strong> and in turning ideas into reliable, working products.`,
-    expRole: "DevOps Intern",
+    aboutHtml: `I build software across web applications, APIs, databases, and systems through coursework and team projects. I'm especially interested in <strong>backend and platform engineering</strong> and have full‑stack range from React interfaces to containerized deployment.`,
+    expRole: "Summer Internship",
     expCompany: "Altice Labs · DevOps team",
     expDesc:
       "Replaced the sudo rules of a product Linux user with polkit rules to make permissions more restrictive and improve security.",
     expDate: "Aug 2026 · 1 month",
     selectedWork: "Selected work",
-    selectedWorkSub: "Selected projects from coursework, team builds and personal work.",
+    selectedWorkSub: "Three builds from coursework, team projects and personal work.",
     otherProjects: "Other projects",
     otherProjectsSub: "Earlier academic and team projects.",
     techAria: "Technologies",
@@ -426,15 +433,14 @@ const translations = {
     dateProxy: "Apr – May 2026",
     dateParking: "Feb – May 2026",
     dateFestival: "Oct – Dec 2025",
-    roleLinha: "My work: owned the Assessment plugin and built compliance rules and the AI legal assistant.",
+    roleLinha: "Team project: owned the Assessment plugin and built compliance rules and the AI legal assistant.",
     descLinha:
-      "Security-compliance platform for Portuguese SMEs, helping them meet European cybersecurity (NIS2), data-protection (GDPR) and AI (AI Act) rules. Plugin-based architecture with a Kotlin/Spring Boot core, React/TypeScript shell, backend-for-frontend (BFF), Python AI service and Docker deployment.",
-    roleOmni: "My work: DevOps Master for the team, focused on CI, deployment and observability.",
+      "Security-compliance platform for Portuguese SMEs, helping them meet European cybersecurity (NIS2), data-protection (GDPR) and AI (AI Act) rules. A plugin-based architecture keeps compliance rules, assessments and the AI legal assistant independent of the shared application shell.",
+    roleOmni: "Team project, DevOps lead: built CI, deployment and observability for the full multi-service stack.",
     descOmni:
-      "Campus e-bike service for a university: short reservations between terminals and rental plans with waiting-list priorities, penalties and fleet telemetry. Built with Java 21, Spring Boot 4, PostgreSQL 16, React 18, an MQTT (device-messaging) fleet simulator, Stripe test payments and Docker deployment.",
-    roleHoop: "Personal project: built the tracking pipeline, API, review flow and web UI.",
+      "Campus e-bike service for a university: short reservations between terminals and rental plans with waiting-list priorities, penalties and fleet telemetry, plus a device-messaging fleet simulator, Stripe test payments and a containerized deployment.",
     descHoop:
-      "Personal, local-first basketball stats app: upload game footage and get per-player and team stats from confirmed events. A semi-automatic pipeline handles player tracking, event detection, a review queue, shot charts and a plain HTML/CSS/JS web UI.",
+      "Personal, local-first basketball stats app: upload game footage and get per-player and team stats from confirmed events. A semi-automatic pipeline handles player tracking, event detection, a review queue and shot charts, with a review UI to confirm or discard each event.",
     altHoop:
       "HoopStats review screen: a basketball clip beside a confidence gauge, shot chart and confirm/scratch controls.",
     altLinha:
@@ -442,15 +448,16 @@ const translations = {
     altOmni:
       "OmniCampus bike map on desktop and mobile: campus terminals with free bikes and docks, battery levels on the phone view.",
     descHttp:
-      "Linux web server built from scratch in C: handles concurrent HTTP/1.1 requests with master-worker processes and thread pools, plus shared-memory statistics, a multithreaded LRU cache and thread-safe logging. Includes functional, concurrency and stress test scripts.",
+      "HTTP/1.1 server built from scratch: handles concurrent requests with master-worker processes and thread pools, a multithreaded LRU cache, shared-memory statistics and thread-safe logging. Includes functional, concurrency and stress test scripts.",
     descProxy:
-      "Reverse proxy that routes requests by priority: selects backend pools, caches responses for a set time (TTL), checks backend health and exposes live WebSocket monitoring plus a TCP binary interface.",
+      "Reverse proxy that routes requests by priority: selects backend pools, caches responses for a set time (TTL), checks backend health and exposes live monitoring plus a TCP binary control interface.",
     descParking:
-      "Parking management platform with a React UI, Keycloak authentication, role-based access, RabbitMQ sensor ingestion, OpenAPI documentation, automatic seeding of users, parks, sensors and history into TimescaleDB, and Docker deployment.",
+      "Parking management platform with role-based access, sensor ingestion, API documentation, automatic seeding of users, parks, sensors and history, and a containerized deployment.",
     descFestival:
       "Relational database for music festivals and competitions, covering schema design, keys, constraints, triggers, stored procedures, and user-defined functions.",
     viewGithub: "View on GitHub",
     viewMicrosite: "Microsite",
+    viewProfile: "More on GitHub",
     backToTop: "Back to top",
     tagDatabase: "Database design",
     degree: "Bachelor's in Software Engineering",
@@ -461,12 +468,12 @@ const translations = {
     eduDate2: "Sep 2021 – Jun 2024",
     contactTitle: "Let's talk.",
     contactLede:
-      "I'm open to opportunities in software engineering and happy to talk about my work or answer any questions.",
+      "I'm open to software engineering internships and junior roles from Jun 2027, and happy to talk about my work or answer any questions.",
   },
   pt: {
     title: "Afonso Santos - Engenharia Informática",
     metaDescription:
-      "Afonso Santos é estudante de Engenharia Informática na Universidade de Aveiro, com interesse em desenvolvimento de software, aplicações web, APIs, bases de dados e sistemas. À procura de oportunidades em engenharia informática.",
+      "Afonso Santos é estudante de Engenharia Informática na Universidade de Aveiro, com interesse em engenharia de backend e plataformas, aplicações web, APIs, bases de dados e sistemas. Licenciatura a concluir em jun 2027; disponível para estágios e funções júnior.",
     skip: "Saltar para o conteúdo",
     primaryNav: "Principal",
     languageLabel: "Idioma",
@@ -476,19 +483,19 @@ const translations = {
     navEducation: "Formação",
     navContact: "Contacto",
     heroRole: "Estudante de Engenharia Informática na Universidade de Aveiro",
-    heroAvailability: "Disponível para oportunidades em engenharia informática com foco em full‑stack",
-    downloadCv: "Descarregar CV (EN)",
+    downloadCv: "Descarregar CV (PDF)",
+    heroEmail: "Email",
     emailAria: "Enviar email a Afonso Santos",
     githubAria: "Perfil de GitHub",
     aboutLabel: "Sobre",
-    aboutHtml: `Construo software em aplicações web, APIs, bases de dados e sistemas através de unidades curriculares e projetos de equipa. Tenho especial interesse em <strong>desenvolvimento full‑stack</strong> e em transformar ideias em produtos fiáveis e funcionais.`,
-    expRole: "Estagiário de DevOps",
+    aboutHtml: `Construo software em aplicações web, APIs, bases de dados e sistemas através de unidades curriculares e projetos de equipa. Tenho especial interesse em <strong>engenharia de backend e plataformas</strong> e experiência full‑stack desde interfaces React ao deploy em contentores.`,
+    expRole: "Estágio de verão",
     expCompany: "Altice Labs · equipa de DevOps",
     expDesc:
       "Substituí as regras de sudo de um utilizador Linux do produto por regras de polkit, tornando as permissões mais restritivas e melhorando a segurança.",
     expDate: "Ago 2026 · 1 mês",
     selectedWork: "Projetos selecionados",
-    selectedWorkSub: "Projetos selecionados de unidades curriculares, trabalhos de grupo e projeto pessoal.",
+    selectedWorkSub: "Três projetos de unidades curriculares, trabalhos de grupo e projeto pessoal.",
     otherProjects: "Outros projetos",
     otherProjectsSub: "Projetos académicos e de equipa anteriores.",
     techAria: "Tecnologias",
@@ -500,16 +507,15 @@ const translations = {
     dateParking: "Fev – Mai 2026",
     dateFestival: "Out – Dez 2025",
     roleLinha:
-      "O meu trabalho: responsável pelo plugin de Avaliação; construí as regras de conformidade e o assistente jurídico de IA.",
+      "Projeto de equipa: responsável pelo plugin de Avaliação; construí as regras de conformidade e o assistente jurídico de IA.",
     descLinha:
-      "Plataforma de conformidade e segurança para PMEs portuguesas, para as ajudar a cumprir as regras europeias de cibersegurança (NIS2), proteção de dados (RGPD) e IA (AI Act). Arquitetura de plugins com core em Kotlin/Spring Boot, shell em React/TypeScript, backend-for-frontend (BFF), serviço de IA em Python e deploy com Docker.",
-    roleOmni: "O meu trabalho: DevOps Master da equipa, com foco em CI, deploy e observabilidade.",
+      "Plataforma de conformidade e segurança para PMEs portuguesas, para as ajudar a cumprir as regras europeias de cibersegurança (NIS2), proteção de dados (RGPD) e IA (AI Act). Uma arquitetura de plugins mantém as regras de conformidade, as avaliações e o assistente jurídico de IA independentes da aplicação base.",
+    roleOmni:
+      "Projeto de equipa, responsável de DevOps: construí CI, deploy e observabilidade para todo o sistema multi-serviço.",
     descOmni:
-      "Serviço de bicicletas elétricas partilhadas para um campus universitário: reservas curtas entre terminais e planos de aluguer com prioridades de lista de espera, penalizações e telemetria da frota. Construído com Java 21, Spring Boot 4, PostgreSQL 16, React 18, um simulador de frota MQTT (mensagens entre dispositivos), pagamentos Stripe em modo de teste e deploy com Docker.",
-    roleHoop:
-      "Projeto pessoal: construí o pipeline de análise, a API, o fluxo de revisão e a interface web.",
+      "Serviço de bicicletas elétricas partilhadas para um campus universitário: reservas curtas entre terminais e planos de aluguer com prioridades de lista de espera, penalizações e telemetria da frota, além de um simulador de frota por mensagens entre dispositivos, pagamentos Stripe em modo de teste e deploy em contentores.",
     descHoop:
-      "Aplicação pessoal e local-first (dados no dispositivo) para estatísticas de basquetebol: carrega vídeos de jogos e obtém estatísticas por jogador e de equipa a partir de eventos confirmados. Um pipeline semiautomático trata do rastreio de jogadores, deteção de eventos, fila de revisão, mapas de lançamento e uma interface web simples em HTML/CSS/JS.",
+      "Aplicação pessoal e local-first (dados no dispositivo) para estatísticas de basquetebol: carrega vídeos de jogos e obtém estatísticas por jogador e de equipa a partir de eventos confirmados. Um pipeline semiautomático trata do rastreio de jogadores, deteção de eventos, fila de revisão e mapas de lançamento, com uma interface para confirmar ou descartar cada evento.",
     altHoop:
       "Ecrã de revisão do HoopStats: um clipe de basquetebol ao lado de uma barra de confiança, mapa de lançamentos e botões de confirmar/descartar.",
     altLinha:
@@ -517,15 +523,16 @@ const translations = {
     altOmni:
       "Mapa de bicicletas do OmniCampus no desktop e no telemóvel: terminais do campus com bicicletas e docas livres e níveis de bateria na vista do telemóvel.",
     descHttp:
-      "Servidor web Linux construído de raiz em C: trata pedidos HTTP/1.1 concorrentes com processos master-worker e thread pools, estatísticas em memória partilhada, uma cache LRU multithread e registo seguro entre threads. Inclui scripts de testes funcionais, de concorrência e de stress.",
+      "Servidor HTTP/1.1 construído de raiz: trata pedidos concorrentes com processos master-worker e thread pools, uma cache LRU multithread, estatísticas em memória partilhada e registo seguro entre threads. Inclui scripts de testes funcionais, de concorrência e de stress.",
     descProxy:
-      "Proxy reverso que encaminha pedidos por prioridade: seleciona pools de backends, guarda respostas em cache durante um tempo definido (TTL), verifica o estado dos backends e expõe monitorização em tempo real por WebSocket e uma interface binária TCP.",
+      "Proxy reverso que encaminha pedidos por prioridade: seleciona pools de backends, guarda respostas em cache durante um tempo definido (TTL), verifica o estado dos backends e expõe monitorização em tempo real e uma interface binária TCP.",
     descParking:
-      "Plataforma de gestão de estacionamento com interface React, autenticação Keycloak, acesso por perfis, ingestão de dados de sensores via RabbitMQ, documentação OpenAPI, povoamento automático de utilizadores, parques, sensores e histórico em TimescaleDB e deploy com Docker.",
+      "Plataforma de gestão de estacionamento com acesso por perfis, ingestão de dados de sensores, documentação da API, povoamento automático de utilizadores, parques, sensores e histórico e deploy em contentores.",
     descFestival:
       "Base de dados relacional para festivais e competições musicais, cobrindo desenho de esquema, chaves, restrições, triggers, procedimentos armazenados e funções definidas pelo utilizador.",
     viewGithub: "Ver no GitHub",
     viewMicrosite: "Microsite",
+    viewProfile: "Mais no GitHub",
     backToTop: "Voltar ao topo",
     tagDatabase: "Design de bases de dados",
     degree: "Licenciatura em Engenharia Informática",
@@ -536,12 +543,17 @@ const translations = {
     eduDate2: "Set 2021 – Jun 2024",
     contactTitle: "Vamos falar.",
     contactLede:
-      "Estou aberto a oportunidades em engenharia informática e disponível para falar sobre o meu trabalho ou responder a qualquer pergunta.",
+      "Estou aberto a estágios e funções júnior em engenharia informática a partir de jun 2027 e disponível para falar sobre o meu trabalho ou responder a qualquer pergunta.",
   },
 };
     (function () {
       const supported = ["en", "pt"];
-      const applyInlineLanguage = (lang) => {
+      const languageStatus = document.getElementById("lang-status");
+      const browserLanguage = () => {
+        const preferred = (navigator.languages && navigator.languages[0]) || navigator.language || "";
+        return /^pt\b/i.test(preferred) ? "pt" : "en";
+      };
+      const applyInlineLanguage = (lang, persist = true) => {
         const nextLang = supported.includes(lang) ? lang : "en";
         const dict = translations[nextLang];
         document.documentElement.lang = nextLang;
@@ -565,21 +577,29 @@ const translations = {
         document.querySelectorAll("[data-set-lang]").forEach((button) => {
           button.setAttribute("aria-pressed", String(button.dataset.setLang === nextLang));
         });
-        try {
-          localStorage.setItem("portfolio-lang", nextLang);
-        } catch {}
+        if (persist) {
+          try {
+            localStorage.setItem("portfolio-lang", nextLang);
+          } catch {}
+        }
+        return nextLang;
       };
 
-      let saved = "en";
+      let saved = null;
       try {
-        saved = localStorage.getItem("portfolio-lang") || "en";
+        saved = localStorage.getItem("portfolio-lang");
       } catch {}
-      if (saved === "pt") applyInlineLanguage("pt");
+      const initialLang = supported.includes(saved) ? saved : browserLanguage();
+      if (initialLang !== "en") applyInlineLanguage(initialLang, false);
 
       document.querySelectorAll("[data-set-lang]").forEach((button) => {
         button.addEventListener("click", () => {
           if (window.__portfolioReady) return;
-          applyInlineLanguage(button.dataset.setLang);
+          const nextLang = applyInlineLanguage(button.dataset.setLang, true);
+          if (languageStatus) {
+            languageStatus.textContent =
+              nextLang === "pt" ? "Idioma: Português" : "Language: English";
+          }
         });
       });
 
@@ -588,7 +608,7 @@ const translations = {
       const nav = header?.querySelector(".site-nav");
       const tools = header?.querySelector(".header-tools");
       if (header && brand && nav && tools) {
-        const mobile = window.matchMedia("(max-width: 860px)");
+        const mobile = window.matchMedia("(max-width: 960px)");
         const orderHeader = () => {
           const order = mobile.matches ? [brand, tools, nav] : [brand, nav, tools];
           order.forEach((element) => header.appendChild(element));

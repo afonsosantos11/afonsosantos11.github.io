@@ -7,6 +7,7 @@ const ariaTranslatable = [...document.querySelectorAll("[data-i18n-aria]")];
 const altTranslatable = [...document.querySelectorAll("[data-i18n-alt]")];
 const langButtons = [...document.querySelectorAll("[data-set-lang]")];
 const metaDescription = document.querySelector('meta[name="description"]');
+const languageStatus = document.getElementById("lang-status");
 
 let currentLang = "en";
 let words = [];
@@ -23,7 +24,7 @@ const checkStatementVisibility = () => {
   if (!statement || !statementPending) return;
   const rect = statement.getBoundingClientRect();
   const visible = Math.min(window.innerHeight, rect.bottom) - Math.max(0, rect.top);
-  if (rect.top <= 0 || visible / rect.height >= 0.8) revealStatement();
+  if (rect.top <= 0 || visible / rect.height >= 0.3) revealStatement();
 };
 
 const onStatementScroll = () => {
@@ -101,7 +102,6 @@ const revealNavLink = (link) => {
 const navSections = [
   ["about", "#about"],
   ["work", "#work"],
-  ["other", "#work"],
   ["experience", "#experience"],
   ["education", "#education"],
   ["contact", "#contact"],
@@ -154,7 +154,7 @@ siteNav?.addEventListener("focusin", (event) => {
 updateActiveNav();
 updateNavOverflow();
 
-const applyLanguage = (lang) => {
+const applyLanguage = (lang, persist = false) => {
   const nextLang = SUPPORTED.includes(lang) ? lang : "en";
   const dict = translations[nextLang];
   currentLang = nextLang;
@@ -185,18 +185,31 @@ const applyLanguage = (lang) => {
   renderStatement(currentLang);
   updateActiveNav();
 
-  try {
-    localStorage.setItem(STORAGE_KEY, currentLang);
-  } catch {}
+  if (persist) {
+    try {
+      localStorage.setItem(STORAGE_KEY, currentLang);
+    } catch {}
+  }
 };
 
 langButtons.forEach((button) => {
-  button.addEventListener("click", () => applyLanguage(button.dataset.setLang));
+  button.addEventListener("click", () => {
+    applyLanguage(button.dataset.setLang, true);
+    if (languageStatus) {
+      languageStatus.textContent =
+        currentLang === "pt" ? "Idioma: Português" : "Language: English";
+    }
+  });
 });
+
+const browserLanguage = () => {
+  const preferred = (navigator.languages && navigator.languages[0]) || navigator.language || "";
+  return /^pt\b/i.test(preferred) ? "pt" : "en";
+};
 
 let savedLang = null;
 try {
   savedLang = localStorage.getItem(STORAGE_KEY);
 } catch {}
-applyLanguage(SUPPORTED.includes(savedLang) ? savedLang : "en");
+applyLanguage(SUPPORTED.includes(savedLang) ? savedLang : browserLanguage());
 window.__portfolioReady = true;
