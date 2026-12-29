@@ -19,7 +19,6 @@
   --line: #e6e3dc;
   --line-strong: #cfcbc1;
   --control-line: #8f897c;
-  --accent: #b4461e;
   --display: "Archivo", "Helvetica Neue", Arial, sans-serif;
   --max: 1120px;
   --pad: clamp(1.25rem, 5vw, 4rem);
@@ -59,12 +58,12 @@ main:focus {
 }
 
 ::selection {
-  background: var(--accent);
+  background: var(--ink);
   color: #fff;
 }
 
 :focus-visible {
-  outline: 2px solid var(--accent);
+  outline: 2px solid var(--ink);
   outline-offset: 3px;
   border-radius: 4px;
 }
@@ -205,7 +204,7 @@ main[id] {
 .site-nav a[aria-current="true"] {
   color: var(--ink);
   text-decoration: underline;
-  text-decoration-color: var(--accent);
+  text-decoration-color: var(--ink);
   text-decoration-thickness: 2px;
   text-underline-offset: 6px;
 }
@@ -395,18 +394,13 @@ main[id] {
 }
 
 .statement {
-  max-width: 960px;
-  color: var(--faint);
-  font-size: clamp(1.25rem, 2.6vw, 2rem);
-  font-weight: 500;
-  line-height: 1.38;
-  letter-spacing: -0.02em;
+  max-width: 65ch;
+  color: var(--muted);
+  font-size: 1.02rem;
+  font-weight: 400;
+  line-height: 1.6;
+  letter-spacing: normal;
   text-wrap: pretty;
-}
-
-.statement strong {
-  color: var(--ink);
-  font-weight: 600;
 }
 
 .statement .sw {
@@ -414,16 +408,15 @@ main[id] {
 }
 
 .statement.is-animated .sw {
-  color: var(--faint);
-  color: color-mix(in oklab, var(--ink) 60%, var(--bg));
+  color: color-mix(in oklab, var(--muted) 60%, var(--bg));
 }
 
 .statement.is-animated .sw.is-on {
-  color: var(--ink);
+  color: var(--muted);
 }
 
 .statement.is-animated .sw.is-accent.is-on {
-  color: var(--accent);
+  color: var(--muted);
 }
 
 .section-head {
@@ -572,7 +565,7 @@ main[id] {
 }
 
 .project-card h3 a:hover {
-  color: var(--accent);
+  color: var(--ink);
 }
 
 .project-card > p,
@@ -589,9 +582,9 @@ main[id] {
 }
 
 .featured-body > p.project-role {
-  margin-bottom: 20px;
-  color: var(--ink);
-  font-weight: 600;
+  margin-bottom: 12px;
+  color: var(--muted);
+  font-weight: 400;
 }
 
 .card-foot {
@@ -783,8 +776,8 @@ main[id] {
 }
 
 .contact-email:hover {
-  border-color: var(--accent);
-  color: var(--accent);
+  border-color: var(--ink);
+  color: var(--ink);
 }
 
 .contact-actions {
