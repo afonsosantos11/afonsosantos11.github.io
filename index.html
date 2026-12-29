@@ -87,8 +87,9 @@
           <button type="button" data-set-lang="en" aria-pressed="true" lang="en">EN</button>
           <button type="button" data-set-lang="pt" aria-pressed="false" lang="pt">PT</button>
         </div>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span data-i18n="menuLabel">Menu</span></button>
       </div>
-      <nav class="site-nav" aria-label="Primary" data-i18n-aria="primaryNav">
+      <nav class="site-nav" id="primary-nav" aria-label="Primary" data-i18n-aria="primaryNav">
         <a href="#about" data-i18n="navAbout">About</a>
         <a href="#work" data-i18n="navWork">Work</a>
         <a href="#experience" data-i18n="navExperience">Experience</a>
@@ -119,8 +120,9 @@
               <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
               <span data-i18n="heroEmail">Email</span>
             </a>
-            <a class="icon-btn" href="https://github.com/afonsosantos11" aria-label="GitHub profile" data-i18n-aria="githubAria">
+            <a class="btn btn-outline" href="https://github.com/afonsosantos11" aria-label="GitHub profile" data-i18n-aria="githubAria">
               <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
+              <span>GitHub</span>
             </a>
           </div>
         </div>
@@ -328,12 +330,7 @@
           </article>
         </div>
 
-        <p class="section-more">
-          <a class="card-link" href="https://github.com/afonsosantos11">
-            <span data-i18n="viewProfile">More on GitHub</span>
-            <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
-          </a>
-        </p>
+        <p class="section-note" data-i18n="otherProjectsNote">Code for these projects is available on request.</p>
       </div>
     </section>
 
@@ -349,7 +346,7 @@
               <p class="edu-school" data-i18n="school">University of Aveiro</p>
             </div>
             <div class="edu-meta">
-              <p data-i18n="eduDate1">Sep 2024 – Present</p>
+              <p data-i18n="eduDate1">Sep 2024 – Jun 2027 (expected)</p>
             </div>
           </div>
           <div class="edu-card">
@@ -376,8 +373,9 @@
               <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>
               <span data-i18n="downloadCv">Download CV (PDF)</span>
             </a>
-            <a class="icon-btn" href="https://github.com/afonsosantos11" aria-label="GitHub profile" data-i18n-aria="githubAria">
+            <a class="btn btn-outline" href="https://github.com/afonsosantos11" aria-label="GitHub profile" data-i18n-aria="githubAria">
               <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
+              <span>GitHub</span>
             </a>
           </div>
         </div>
@@ -409,6 +407,7 @@ const translations = {
     navWork: "Work",
     navEducation: "Education",
     navContact: "Contact",
+    menuLabel: "Menu",
     heroRole: "Software engineering student at the University of Aveiro",
     downloadCv: "Download CV (PDF)",
     heroEmail: "Email",
@@ -457,12 +456,12 @@ const translations = {
       "Relational database for music festivals and competitions, covering schema design, keys, constraints, triggers, stored procedures, and user-defined functions.",
     viewGithub: "View on GitHub",
     viewMicrosite: "Microsite",
-    viewProfile: "More on GitHub",
+    otherProjectsNote: "Code for these projects is available on request.",
     backToTop: "Back to top",
     tagDatabase: "Database design",
     degree: "Bachelor's in Software Engineering",
     school: "University of Aveiro",
-    eduDate1: "Sep 2024 – Present",
+    eduDate1: "Sep 2024 – Jun 2027 (expected)",
     highSchool: "High School Education, Sciences",
     highSchoolName: "Dr. Mário Sacramento Secondary School",
     eduDate2: "Sep 2021 – Jun 2024",
@@ -482,6 +481,7 @@ const translations = {
     navWork: "Projetos",
     navEducation: "Formação",
     navContact: "Contacto",
+    menuLabel: "Menu",
     heroRole: "Estudante de Engenharia Informática na Universidade de Aveiro",
     downloadCv: "Descarregar CV (PDF)",
     heroEmail: "Email",
@@ -532,12 +532,12 @@ const translations = {
       "Base de dados relacional para festivais e competições musicais, cobrindo desenho de esquema, chaves, restrições, triggers, procedimentos armazenados e funções definidas pelo utilizador.",
     viewGithub: "Ver no GitHub",
     viewMicrosite: "Microsite",
-    viewProfile: "Mais no GitHub",
+    otherProjectsNote: "O código destes projetos está disponível mediante pedido.",
     backToTop: "Voltar ao topo",
     tagDatabase: "Design de bases de dados",
     degree: "Licenciatura em Engenharia Informática",
     school: "Universidade de Aveiro",
-    eduDate1: "Set 2024 – Presente",
+    eduDate1: "Set 2024 – Jun 2027 (prevista)",
     highSchool: "Ensino Secundário, Ciências",
     highSchoolName: "Escola Secundária Dr. Mário Sacramento",
     eduDate2: "Set 2021 – Jun 2024",
@@ -607,9 +607,28 @@ const translations = {
       const brand = header?.querySelector(".brand");
       const nav = header?.querySelector(".site-nav");
       const tools = header?.querySelector(".header-tools");
+      const menuToggle = header?.querySelector(".nav-toggle");
+      const setMenu = (open) => {
+        if (!menuToggle || !nav) return;
+        menuToggle.setAttribute("aria-expanded", String(open));
+        nav.classList.toggle("is-open", open);
+      };
+      menuToggle?.addEventListener("click", () => {
+        setMenu(menuToggle.getAttribute("aria-expanded") !== "true");
+      });
+      nav?.addEventListener("click", (event) => {
+        if (event.target.closest("a")) window.setTimeout(() => setMenu(false), 0);
+      });
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && menuToggle?.getAttribute("aria-expanded") === "true") {
+          setMenu(false);
+          menuToggle.focus();
+        }
+      });
       if (header && brand && nav && tools) {
         const mobile = window.matchMedia("(max-width: 960px)");
         const orderHeader = () => {
+          if (!mobile.matches) setMenu(false);
           const order = mobile.matches ? [brand, tools, nav] : [brand, nav, tools];
           order.forEach((element) => header.appendChild(element));
         };

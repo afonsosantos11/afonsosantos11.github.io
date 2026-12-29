@@ -77,32 +77,13 @@ const renderStatement = (lang) => {
   observeStatement();
 };
 
-const siteNav = document.querySelector(".site-nav");
 const navLinks = [...document.querySelectorAll('.site-nav a[href^="#"]')];
-
-const updateNavOverflow = () => {
-  if (!siteNav) return;
-  const max = siteNav.scrollWidth - siteNav.clientWidth;
-  siteNav.classList.toggle("is-scrollable-left", siteNav.scrollLeft > 1);
-  siteNav.classList.toggle("is-scrollable-right", max - siteNav.scrollLeft > 1);
-};
-
-const revealNavLink = (link) => {
-  if (!siteNav || !link) return;
-  const navRect = siteNav.getBoundingClientRect();
-  const linkRect = link.getBoundingClientRect();
-  if (linkRect.left < navRect.left) {
-    siteNav.scrollLeft -= navRect.left - linkRect.left;
-  } else if (linkRect.right > navRect.right) {
-    siteNav.scrollLeft += linkRect.right - navRect.right;
-  }
-  updateNavOverflow();
-};
 
 const navSections = [
   ["about", "#about"],
   ["work", "#work"],
   ["experience", "#experience"],
+  ["other", "#work"],
   ["education", "#education"],
   ["contact", "#contact"],
 ]
@@ -128,13 +109,10 @@ const updateActiveNav = () => {
   navLinks.forEach((link) => {
     if (link.getAttribute("href") === activeHref) {
       link.setAttribute("aria-current", "true");
-      revealNavLink(link);
     } else {
       link.removeAttribute("aria-current");
     }
   });
-  if (window.scrollY <= 1 && siteNav) siteNav.scrollLeft = 0;
-  updateNavOverflow();
 };
 
 const onNavScroll = () => {
@@ -142,17 +120,8 @@ const onNavScroll = () => {
 };
 
 window.addEventListener("scroll", onNavScroll, { passive: true });
-window.addEventListener("resize", () => {
-  updateActiveNav();
-  updateNavOverflow();
-});
-siteNav?.addEventListener("scroll", updateNavOverflow, { passive: true });
-siteNav?.addEventListener("focusin", (event) => {
-  const link = event.target.closest("a");
-  if (link) revealNavLink(link);
-});
+window.addEventListener("resize", updateActiveNav);
 updateActiveNav();
-updateNavOverflow();
 
 const applyLanguage = (lang, persist = false) => {
   const nextLang = SUPPORTED.includes(lang) ? lang : "en";
