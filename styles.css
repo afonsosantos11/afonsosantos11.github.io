@@ -394,29 +394,18 @@ main[id] {
 }
 
 .statement {
-  max-width: 65ch;
-  color: var(--muted);
-  font-size: 1.02rem;
-  font-weight: 400;
-  line-height: 1.6;
+  max-width: 55ch;
+  color: var(--ink);
+  font-size: 1.52rem;
+  font-weight: 450;
+  line-height: 1.45;
   letter-spacing: normal;
   text-wrap: pretty;
 }
 
-.statement .sw {
-  transition: color 0.3s var(--ease);
-}
-
-.statement.is-animated .sw {
-  color: color-mix(in oklab, var(--muted) 60%, var(--bg));
-}
-
-.statement.is-animated .sw.is-on {
-  color: var(--muted);
-}
-
-.statement.is-animated .sw.is-accent.is-on {
-  color: var(--muted);
+.statement strong {
+  color: var(--ink);
+  font-weight: 650;
 }
 
 .section-head {
